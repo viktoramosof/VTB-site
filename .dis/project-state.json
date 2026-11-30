@@ -90,5 +90,13 @@
     "operator_condition": "Мы стараемся на этапе референсов найти страницу, полностью подходящую по структуре (это главный критерий)",
     "record_path": ".dis/project-state.json",
     "trusted_receipt": null
+  },
+  "alpha_exploration": {
+    "stage": "discovery",
+    "packet_version": "0.4",
+    "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
+    "status": "IN_PROGRESS",
+    "operator_authorization": "Разрешаю начать Discovery v0.4 в режиме Alpha без защищенного контроллера",
+    "trusted_receipt": null
   }
 }
