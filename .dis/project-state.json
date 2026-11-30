@@ -121,7 +121,7 @@
     "stage": "prototype",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Выбираю HTML и разрешаю начать прототип v0.1 в режиме Alpha без защищенного контроллера",
@@ -205,6 +205,42 @@
     "alpha_preflight": {
       "input_texts_loaded": true,
       "protected_dec_pre_exec": "NOT_CHECKED"
+    },
+    "result": {
+      "version": "0.1",
+      "format": "clickable_html",
+      "sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c",
+      "criteria": {
+        "PT1": "PASS_INTERNAL_REVIEW",
+        "PT2": "PASS_INTERNAL_REVIEW",
+        "PT3": "PASS_INTERNAL_REVIEW",
+        "PT4": "PASS_INTERNAL_REVIEW"
+      },
+      "checks": {
+        "browser": "Chrome on Windows (Playwright)",
+        "viewports_px": [
+          "360x780",
+          "768x1024",
+          "1440x960"
+        ],
+        "covered": [
+          "ordered sections",
+          "internal navigation",
+          "menu disclosure",
+          "prefilled contact topic",
+          "demo validation, error and success",
+          "two game triggers, focus trap and restoration",
+          "form obstruction and horizontal overflow",
+          "external navigation and simulated destination return"
+        ],
+        "visual_review": "mobile and desktop screenshots reviewed, desktop-only menu duplication corrected and regression tested",
+        "native_device_and_full_browser_matrix": "NOT_CHECKED",
+        "production_services": "DEMO_ONLY"
+      },
+      "source_docx_binary_sha256": "NOT_CHECKED",
+      "protected_dec_pre_exec": "NOT_CHECKED",
+      "production_validation": "NOT_STARTED",
+      "author_review": null
     }
   },
   "alpha_stage_history": [
