@@ -325,12 +325,12 @@
     "native_tool_enforcement": "NOT_ENFORCED",
     "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
     "result": {
-      "version": "0.1",
+      "version": "0.2",
       "format": "standalone_html",
-      "sha256": "1754b8c425334845e31b6ea9ddc2cdea41e093cdf9aa20b6a3708746f4403d5a",
+      "sha256": "427463d21a9ba66e5b75b63512081c26a34a98b636d3f70a6c45c6b17585f9fd",
       "artifact": {
-        "filename": "VTB-Arena-VIP-Manager-Contact-v0.1.html",
-        "library_file_id": "libfile_fde3_f-44fc4f6027b08191a14e76bb69dca439_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "filename": "VTB-Arena-VIP-Manager-Contact-v0.2.html",
+        "library_file_id": "libfile_fde3_f-d7d3da1587188191ab51e792aae3b0c4_7a21fd50f6dc8191aa3f6d708d6e2749",
         "library_version": 0
       },
       "criteria": {
@@ -377,7 +377,7 @@
             900
           ]
         ],
-        "dec_ledger_sha256": "cf5453591c805f31163f771071ec226487a31ea6383fffd6017f60da9b502603",
+        "dec_ledger_sha256": "e9f98d3f5ebd81881c69d32ce1d42b0d2abe02f8886505dc5c3daf509d43f38d",
         "enforcement": "NOT_ENFORCED",
         "verified": [
           "P07 eighth; prior sections and footer markup match reviewed baseline",
@@ -385,15 +385,89 @@
           "Visible labels and targeted validation, pending and one-shot failure, retry and simulated success",
           "Touch, keyboard, 44px targets and no floating game overlap",
           "No endpoint or storage; external return state excludes form data",
-          "Game and events navigation preserved"
+          "Game and events navigation preserved",
+          "New image decodes; actual desktop and mobile treatment inspected; DOM and runtime remain identical to v0.1"
         ],
         "simulation": "Append ?form=error before the hash to simulate the first valid submission failing. Subsequent attempt resolves successfully in local preview.",
-        "asset_note": "Generated concierge desk concept illustration.",
+        "asset_note": "Generated concierge concept photograph with a fictional person. Production approval of media remains open.",
         "production_validation": "NOT_STARTED",
         "release_and_CMS": "NOT_CHECKED"
       },
-      "author_review": null
-    }
+      "author_review": null,
+      "revision_scope": "P07 visual design only. Full-width concierge photo and dark embedded form, stacked on mobile. Body and interactive scripts byte-identical to v0.1."
+    },
+    "result_history": [
+      {
+        "version": "0.1",
+        "format": "standalone_html",
+        "sha256": "1754b8c425334845e31b6ea9ddc2cdea41e093cdf9aa20b6a3708746f4403d5a",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Manager-Contact-v0.1.html",
+          "library_file_id": "libfile_fde3_f-44fc4f6027b08191a14e76bb69dca439_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "FORM1": "PASS_INTERNAL_REVIEW",
+          "FORM2": "PASS_INTERNAL_REVIEW",
+          "FORM3": "PASS_INTERNAL_REVIEW",
+          "FORM4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              320,
+              640
+            ],
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              667,
+              375
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "visual_review": [
+            [
+              360,
+              640
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "dec_ledger_sha256": "cf5453591c805f31163f771071ec226487a31ea6383fffd6017f60da9b502603",
+          "enforcement": "NOT_ENFORCED",
+          "verified": [
+            "P07 eighth; prior sections and footer markup match reviewed baseline",
+            "Both general and all four contextual paths retain focus and correct topic; an authored draft is preserved",
+            "Visible labels and targeted validation, pending and one-shot failure, retry and simulated success",
+            "Touch, keyboard, 44px targets and no floating game overlap",
+            "No endpoint or storage; external return state excludes form data",
+            "Game and events navigation preserved"
+          ],
+          "simulation": "Append ?form=error before the hash to simulate the first valid submission failing. Subsequent attempt resolves successfully in local preview.",
+          "asset_note": "Generated concierge desk concept illustration.",
+          "production_validation": "NOT_STARTED",
+          "release_and_CMS": "NOT_CHECKED"
+        },
+        "author_review": null
+      }
+    ]
   },
   "alpha_stage_history": [
     {
