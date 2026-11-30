@@ -123,8 +123,12 @@
     "section_label": "Скоро на арене",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "AWAITING_EXPLICIT_START_AUTHORIZATION",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать “Скоро на арене” v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "HCA/FA-01 visual assembly of P03 'Скоро на арене' and its transition from accepted HERO and toward P04 in a shared review preview. Subsequent sections remain prototype context. Excludes production event feed, CMS integration, publishing and full-page FA-02.",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
