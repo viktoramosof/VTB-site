@@ -118,18 +118,13 @@
     }
   },
   "alpha_next_stage_candidate": {
-    "stage": "full_page_visual_continuity",
-    "section_label": "Плавные переходы по всей странице",
+    "stage": "full_page_review",
+    "section_label": "Финальная проверка страницы",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROCEDURAL_REVIEW_ACCEPTED",
-    "start_authorization": {
-      "kind": "PROCEDURAL_ALPHA",
-      "operator_wording": "Плавные переходы по всей странице” v0.1 в режиме Alpha без защищенного контроллера",
-      "authorization_context": "Direct response specifying scope, version and mode to the requested Stage Start Authorization.",
-      "trusted_receipt": null
-    },
-    "scope": "Page-wide visual continuity pass on the accepted integrated HERO v0.6 artifact. Unify the background, vertical spacing and visual joins across P01–P08 and P09 in their accepted order, including the existing header and footer where they meet the page. Preserve section content, photography, primary composition and interactive journeys. Formal acceptance of footer content and full-page review remain separate.",
+    "status": "PROPOSED",
+    "start_authorization": null,
+    "scope": "Full-Page Review of the integrated portal design. Review the nine existing positions using accepted visual-continuity v0.1. Separate footer design is excluded by operator. Retain the existing minimal footer with official-site and return-to-top links and check them as part of the integrated page. Any material design change requires a separately scoped iteration.",
     "inputs": {
       "route": "A",
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
@@ -256,18 +251,26 @@
         "approval_commit": "672cbed651c20af01898d15b0a232ad8d1e0c295",
         "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
       },
-      "base_seam_audit": {
-        "viewports": [
-          390,
-          1440
-        ],
-        "observations": [
-          "Dark P03, warm light P04, dark P05 create hard horizontal breaks.",
-          "P09, P06 and P07 each use a different pale blue surface.",
-          "Header/footer white; several sections have full-width rules."
-        ]
-      },
       "operator_direction": "Smooth transitions across the whole page, avoiding visibly separated white background bands.",
+      "visual_continuity": {
+        "version": "0.1",
+        "sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Continuity-v0.1.html",
+          "library_file_id": "libfile_fde3_f-ee13bef4192c819187a60904a19ff023_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "approval_commit": "04070a71f712699d40161ae067be3fbeda50118a",
+        "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+      },
+      "scope_decisions": [
+        {
+          "section_id": "P08",
+          "decision": "SKIP_SEPARATE_FOOTER_DESIGN",
+          "operator_wording": "давай подвал не будем делать",
+          "implementation_assumption": "Keep existing compact two-link footer in the approved baseline; no new footer content or design."
+        }
+      ],
       "applicable_synthesis_requirements": [
         "CS-R01",
         "CS-R02",
@@ -283,7 +286,7 @@
     },
     "production_route": {
       "primary": "R1_DIRECT_CODE",
-      "selection_basis": "Coordinate shared surfaces and adjacent sections in integrated HTML and inspect rendered seams."
+      "selection_basis": "Inspect the accepted combined preview in a browser. Use the existing HTML as review baseline."
     },
     "prompt_sources": [
       {
@@ -329,107 +332,34 @@
     ],
     "acceptance_criteria": [
       {
-        "id": "CONT1",
+        "id": "FPR1",
         "class": "REQUIRED",
-        "criterion": "A connected deep navy page surface and predictable spacing replace abrupt full-width white bands and separator rules. HERO photograph transitions naturally into the event area; avoid fogging the image or obscuring the menu and phone."
+        "criterion": "Inspect a full desktop and mobile scroll, validate section order and rhythm, consistent brand/visual surfaces, readable content and no clipping or collisions."
       },
       {
-        "id": "CONT2",
+        "id": "FPR2",
         "class": "REQUIRED",
-        "criterion": "Review every adjacent pair and a continuous scroll on desktop and mobile. Align widths and vertical rhythm where useful; retain local light surfaces that serve readability."
+        "criterion": "Check both HERO actions, menu and service context, event switching, game entries and exit, manager simulated states, anchor links and the existing utility footer links."
       },
       {
-        "id": "CONT3",
+        "id": "FPR3",
         "class": "REQUIRED",
-        "criterion": "Check typography contrast, focus, practical hit targets and no horizontal clipping. Preserve accepted section order, images, text and critical anchors, game overlay and form behavior."
+        "criterion": "Record verified issues, design acceptance blockers and production dependencies. Keep production hypotheses and form handler, CMS and asset approvals open until verified."
       },
       {
-        "id": "CONT4",
+        "id": "FPR4",
         "class": "REQUIRED",
-        "criterion": "Compare the revised actual page to accepted v0.6 at representative mobile and desktop sizes. Record footer and final review dependencies, avoid changes to production status."
+        "criterion": "Present one identified review version and the proposed artifact handoff scope. Design acceptance and delivery packaging follow separate operator approval."
       }
     ],
-    "deliverable": "Integrated standalone Alpha HTML with coordinated page surfaces, mobile and desktop seam review, and regression evidence.",
+    "deliverable": "Version-bound full-page review with desktop and mobile evidence, interaction checks and an explicit list of open items for handoff.",
     "open_items": [
-      "Separate explicit Alpha SSA before changing code. Footer content acceptance and final Full-Page Review remain open."
+      "Await separate Alpha SSA. Production tests, backend, CMS, source asset approvals and delivery packaging are outside this review."
     ],
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
-    "result": {
-      "version": "0.1",
-      "format": "standalone_html",
-      "sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
-      "artifact": {
-        "filename": "VTB-Arena-VIP-Continuity-v0.1.html",
-        "library_file_id": "libfile_fde3_f-ee13bef4192c819187a60904a19ff023_7a21fd50f6dc8191aa3f6d708d6e2749",
-        "library_version": 0
-      },
-      "criteria": {
-        "CONT1": "PASS_INTERNAL_REVIEW",
-        "CONT2": "PASS_INTERNAL_REVIEW",
-        "CONT3": "PASS_INTERNAL_REVIEW",
-        "CONT4": "PASS_INTERNAL_REVIEW"
-      },
-      "checks": {
-        "browser": "Chrome on Windows",
-        "viewports": [
-          [
-            320,
-            640
-          ],
-          [
-            360,
-            640
-          ],
-          [
-            390,
-            844
-          ],
-          [
-            667,
-            375
-          ],
-          [
-            768,
-            1024
-          ],
-          [
-            1440,
-            900
-          ]
-        ],
-        "visual_review": [
-          [
-            390,
-            844
-          ],
-          [
-            1440,
-            900
-          ]
-        ],
-        "dec_ledger_sha256": "500030747e58afc8a8cd11157e255d97b320c9113a462b836e7d1521b5a75969",
-        "enforcement": "NOT_ENFORCED",
-        "verified": [
-          "Eight joins across nine sections share one navy canvas and no full-width borders; subtle HERO fade.",
-          "Shared width and vertical rhythm. Functionally useful local light card surfaces retained.",
-          "CSS-only change; all body markup and scripts byte-identical to accepted HERO v0.6.",
-          "No horizontal overflow including prior 320px issue; cover, HERO actions, menu context, simulated form submission, game and afisha regression checked."
-        ],
-        "production_validation": "NOT_STARTED",
-        "release_and_CMS": "NOT_CHECKED"
-      },
-      "author_review": {
-        "stage": "full_page_visual_continuity",
-        "status": "PROCEDURAL_REVIEW_ACCEPTED",
-        "result_version": "0.1",
-        "artifact_sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
-        "scope": "Integrated page visual continuity, backgrounds, spacing and joins at all nine positions.",
-        "operator_wording": "Принимаю “Плавные переходы по всей странице” v0.1",
-        "trusted_receipt": null
-      }
-    }
+    "procedural_dec_pre_exec": "PENDING",
+    "result": null
   },
   "alpha_stage_history": [
     {
@@ -4645,6 +4575,320 @@
           "revision_scope": "Mobile leaders removed and both mobile CTA targets made equal. Menu cover restyled with blue/cyan brand-inspired graphics on both photo compositions."
         }
       ]
+    },
+    {
+      "stage": "full_page_visual_continuity",
+      "section_label": "Плавные переходы по всей странице",
+      "packet_version": "0.1",
+      "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
+      "status": "PROCEDURAL_REVIEW_ACCEPTED",
+      "start_authorization": {
+        "kind": "PROCEDURAL_ALPHA",
+        "operator_wording": "Плавные переходы по всей странице” v0.1 в режиме Alpha без защищенного контроллера",
+        "authorization_context": "Direct response specifying scope, version and mode to the requested Stage Start Authorization.",
+        "trusted_receipt": null
+      },
+      "scope": "Page-wide visual continuity pass on the accepted integrated HERO v0.6 artifact. Unify the background, vertical spacing and visual joins across P01–P08 and P09 in their accepted order, including the existing header and footer where they meet the page. Preserve section content, photography, primary composition and interactive journeys. Formal acceptance of footer content and full-page review remain separate.",
+      "inputs": {
+        "route": "A",
+        "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
+        "semantic_result_version": "0.3",
+        "semantic_result_sha256": "3e2a1ca7b9fb4699aa2246475c06e017488f6ccc68dbd2fcb89bd4fff56246dd",
+        "section_order": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P09",
+          "P06",
+          "P07",
+          "P08"
+        ],
+        "creative_synthesis": {
+          "version": "0.2",
+          "sha256": "d75222e4a6e651eb4f1d8cd0692a1827cd69d860994dd5d3ed169ab3ba2fa7a4",
+          "artifact": {
+            "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.2.md",
+            "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 1
+          },
+          "approval_commit": "d611e6361471ef6115ecc65e1be8311958233fa2",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "seed_ui_kit": {
+          "version": "0.3",
+          "sha256": "e9c86bee6b29c5325aa9557ba55b0bd4ce440108a1c362f89b66e69bea52528d",
+          "approval_commit": "918805c965334d2abfbd95ac3f11ea2eca854b80",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "hero": {
+          "version": "0.2",
+          "sha256": "d5dc523b703097684435c05f8d16af192797039aced39da32a34bd89ec9b306b",
+          "archive_sha256": "1afb9d94c0e68db22ae4690dfcc7a95ec4b18c0708dc58b8f3c853fe1fcd7782",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-HERO-v0.2.zip",
+            "library_file_id": "libfile_fde3_f-23c5179efbac8191bb07e0496670e913_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "6695a5dc0f74473bc77d11da8602f1046007ca8c",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED",
+          "operator_visual_selection": "wide_table"
+        },
+        "preview_hero_revision": "0.3_PROPOSED_ONLY",
+        "events": {
+          "version": "0.4",
+          "sha256": "91908b4f7ca0c8a479f303b92c99c521b2b27f45c9d3d8a8fcbfc343e50110b7",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-Events-v0.4-HERO-v0.3.html",
+            "library_file_id": "libfile_fde3_f-746032e092748191bdc1cc1a7e0555f6_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "f80ada91baf704daaf525b34cb38bb6ec978fe54",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "guest_menu": {
+          "version": "0.2",
+          "sha256": "384d1fe03857deb2df12a63ca2bebbf03901d7d77190f4a3e583a1ac63813579",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-Guest-Menu-v0.2.html",
+            "library_file_id": "libfile_fde3_f-b6afd6896fb08191b09956883e73ea8b_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "180cb395b4fe227c0b220e11eb74d44356dff9d5",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "visitor_copy_rule": "Keep illustration and prototype captions out of visitor-facing UI. Keep provenance in project records and truthful functional feedback in the prototype.",
+        "all_discovery_hypotheses": "OPEN_PENDING_PRODUCTION_TESTS",
+        "guest_services": {
+          "version": "0.2",
+          "sha256": "2add7c3b8a023ae2d037546657868c11a5626271f04c1dfb1fe6b24bafecc082",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-Guest-Services-Door-Cards-v0.2.html",
+            "library_file_id": "libfile_fde3_f-c5874279997c8191a2077279efbf997c_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "d7b6a4274d99b6a933e43c71153f95a41eee796d",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "guest_game": {
+          "version": "0.2",
+          "sha256": "687f2ecfd228bdc22ca26a61be4ba1fdd4bdf1baf44f6a45a940fc440b0a36e6",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-Guest-Game-v0.2.html",
+            "library_file_id": "libfile_fde3_f-0e95fae6d31481918a707229c68dc400_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "837a4eee955233c96a4214418920588ccd0f1718",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "visitor_information": {
+          "version": "0.3",
+          "sha256": "fd02ed694d3b89338425da0f56ec057773463c0dd1e03ddc28692adac46e40c3",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-Visitor-Information-v0.3.html",
+            "library_file_id": "libfile_fde3_f-135a27bd89048191b229d5336b2e7c3c_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "57387512a7b29bd575ff69b291f2d4849e785077",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "manager_contact": {
+          "version": "0.4",
+          "sha256": "a8a668c3ecffc2105d57bdb2af924434ae93704b16704de31da5aa2f65ca5b47",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-Manager-Contact-v0.4.html",
+            "library_file_id": "libfile_fde3_f-90b8757b01e0819183f801d32329a61e_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "bb92d4a4dff6390d551993e2c2210c13be62c4da",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "hero_refinement": {
+          "version": "0.6",
+          "sha256": "ed4b297724420854af2ff46c0e123d5f2aeaf894a64d858d7c71262db2730ee8",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-HERO-v0.6.html",
+            "library_file_id": "libfile_fde3_f-6eceebc61f1081919d07c2b3bd6e4d45_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "approval_commit": "672cbed651c20af01898d15b0a232ad8d1e0c295",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "base_seam_audit": {
+          "viewports": [
+            390,
+            1440
+          ],
+          "observations": [
+            "Dark P03, warm light P04, dark P05 create hard horizontal breaks.",
+            "P09, P06 and P07 each use a different pale blue surface.",
+            "Header/footer white; several sections have full-width rules."
+          ]
+        },
+        "operator_direction": "Smooth transitions across the whole page, avoiding visibly separated white background bands.",
+        "applicable_synthesis_requirements": [
+          "CS-R01",
+          "CS-R02",
+          "CS-R05",
+          "CS-R06",
+          "CS-R08",
+          "CS-R09",
+          "CS-R10",
+          "CS-R11",
+          "CS-R12",
+          "CS-R13"
+        ]
+      },
+      "production_route": {
+        "primary": "R1_DIRECT_CODE",
+        "selection_basis": "Coordinate shared surfaces and adjacent sections in integrated HTML and inspect rendered seams."
+      },
+      "prompt_sources": [
+        {
+          "path": "prompts/pcs-stage-start-v1.1.md",
+          "git_blob_sha": "68c34e1d8c6ea12d47e113921e51e37781e8b7f6"
+        },
+        {
+          "path": "methodology/document-to-execution-contract.md",
+          "git_blob_sha": "64c0788ed8c6964b6bac19ff2335ec2c29f87409"
+        },
+        {
+          "path": "methodology/stage-transition-guard.md",
+          "git_blob_sha": "17bc292d75d7a7ca97c54aee45ac9bece1e0337f"
+        },
+        {
+          "path": "prompts/mobile-first-design.md",
+          "git_blob_sha": "c8b440bff314667da3f314ab1baa740e63a97c58"
+        },
+        {
+          "path": "methodology/full-landing-continuity.md",
+          "git_blob_sha": "0500177c99684b2f938527b0238298b237182a05"
+        },
+        {
+          "path": "methodology/production-routing.md",
+          "git_blob_sha": "43a299080c9daf7b74a3ca43225869c2a6842e5e"
+        },
+        {
+          "path": "methodology/dis-master-process-v1.md",
+          "git_blob_sha": "092687e190915bd614b132a99c48c680daed3a98"
+        },
+        {
+          "path": "methodology/human-guided-creative-frankenstein.md",
+          "git_blob_sha": "1a038e89edf3fb64b2ea87be0c2347e606e52ce0"
+        },
+        {
+          "path": "methodology/ui-kit-gate.md",
+          "git_blob_sha": "90af980bb13c5ba6b3d560c4ccf0125159c8e679"
+        },
+        {
+          "path": "prompts/pcs-stage-result-v1.1.md",
+          "git_blob_sha": "6f961502d21386c1628543b3da0a6b6d885f5573"
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "CONT1",
+          "class": "REQUIRED",
+          "criterion": "A connected deep navy page surface and predictable spacing replace abrupt full-width white bands and separator rules. HERO photograph transitions naturally into the event area; avoid fogging the image or obscuring the menu and phone."
+        },
+        {
+          "id": "CONT2",
+          "class": "REQUIRED",
+          "criterion": "Review every adjacent pair and a continuous scroll on desktop and mobile. Align widths and vertical rhythm where useful; retain local light surfaces that serve readability."
+        },
+        {
+          "id": "CONT3",
+          "class": "REQUIRED",
+          "criterion": "Check typography contrast, focus, practical hit targets and no horizontal clipping. Preserve accepted section order, images, text and critical anchors, game overlay and form behavior."
+        },
+        {
+          "id": "CONT4",
+          "class": "REQUIRED",
+          "criterion": "Compare the revised actual page to accepted v0.6 at representative mobile and desktop sizes. Record footer and final review dependencies, avoid changes to production status."
+        }
+      ],
+      "deliverable": "Integrated standalone Alpha HTML with coordinated page surfaces, mobile and desktop seam review, and regression evidence.",
+      "open_items": [
+        "Separate explicit Alpha SSA before changing code. Footer content acceptance and final Full-Page Review remain open."
+      ],
+      "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+      "native_tool_enforcement": "NOT_ENFORCED",
+      "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
+      "result": {
+        "version": "0.1",
+        "format": "standalone_html",
+        "sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Continuity-v0.1.html",
+          "library_file_id": "libfile_fde3_f-ee13bef4192c819187a60904a19ff023_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "CONT1": "PASS_INTERNAL_REVIEW",
+          "CONT2": "PASS_INTERNAL_REVIEW",
+          "CONT3": "PASS_INTERNAL_REVIEW",
+          "CONT4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              320,
+              640
+            ],
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              667,
+              375
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "visual_review": [
+            [
+              390,
+              844
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "dec_ledger_sha256": "500030747e58afc8a8cd11157e255d97b320c9113a462b836e7d1521b5a75969",
+          "enforcement": "NOT_ENFORCED",
+          "verified": [
+            "Eight joins across nine sections share one navy canvas and no full-width borders; subtle HERO fade.",
+            "Shared width and vertical rhythm. Functionally useful local light card surfaces retained.",
+            "CSS-only change; all body markup and scripts byte-identical to accepted HERO v0.6.",
+            "No horizontal overflow including prior 320px issue; cover, HERO actions, menu context, simulated form submission, game and afisha regression checked."
+          ],
+          "production_validation": "NOT_STARTED",
+          "release_and_CMS": "NOT_CHECKED"
+        },
+        "author_review": {
+          "stage": "full_page_visual_continuity",
+          "status": "PROCEDURAL_REVIEW_ACCEPTED",
+          "result_version": "0.1",
+          "artifact_sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
+          "scope": "Integrated page visual continuity, backgrounds, spacing and joins at all nine positions.",
+          "operator_wording": "Принимаю “Плавные переходы по всей странице” v0.1",
+          "trusted_receipt": null
+        }
+      }
     }
   ]
 }
