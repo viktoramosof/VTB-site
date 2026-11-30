@@ -122,7 +122,7 @@
     "section_label": "Финальная проверка страницы",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать финальную проверку страницы v0.1 в режиме Alpha без защищенного контроллера",
@@ -362,8 +362,94 @@
     ],
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PENDING",
-    "result": null
+    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
+    "result": {
+      "version": "0.1",
+      "format": "standalone_review_html",
+      "sha256": "b86c5da078c8d9a772d786e4571fc3d523f3c2e52491d0e198041591a6323b0f",
+      "artifact": {
+        "filename": "VTB-Arena-VIP-Full-Page-Review-v0.1.html",
+        "library_file_id": "libfile_fde3_f-1dafb38873648191abd5be56189555bf_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "library_version": 0
+      },
+      "reviewed_page": {
+        "version": "0.1",
+        "sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Continuity-v0.1.html",
+          "library_file_id": "libfile_fde3_f-ee13bef4192c819187a60904a19ff023_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "approval_commit": "04070a71f712699d40161ae067be3fbeda50118a",
+        "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+      },
+      "criteria": {
+        "FPR1": "PASS_INTERNAL_REVIEW",
+        "FPR2": "PASS_INTERNAL_REVIEW",
+        "FPR3": "PASS_INTERNAL_REVIEW",
+        "FPR4": "PASS_INTERNAL_REVIEW"
+      },
+      "checks": {
+        "browser": "Chrome on Windows",
+        "viewports": [
+          [
+            320,
+            640
+          ],
+          [
+            360,
+            640
+          ],
+          [
+            390,
+            844
+          ],
+          [
+            667,
+            375
+          ],
+          [
+            768,
+            1024
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "visual_review": [
+          [
+            390,
+            844
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "dec_ledger_sha256": "3e872226d267092503a3f2aae316007d59fabe7054cc168848648198eee417df",
+        "enforcement": "NOT_ENFORCED",
+        "verified": [
+          "Nine positions and all eight seams without horizontal overflow",
+          "All 10 external links wired correctly and official destinations checked separately",
+          "HERO, event tabs and empty state, mobile navigation, footer, game complete/replay, and contact form states and context"
+        ],
+        "finding": "Dynamo/Irby official event document title mentions another matchup and November 25; official listing and event body confirm the preview card's Dynamo–Irby and December 1.",
+        "design_acceptance_blockers": [],
+        "production_dependencies": [
+          "Real form recipient, routing and handler",
+          "CMS/event freshness and menu/service content",
+          "Brand and generated asset approval",
+          "Release device/browser checks, H1–H8 production validation"
+        ],
+        "production_validation": "NOT_STARTED"
+      },
+      "proposed_handoff": [
+        "Autonomous final HTML",
+        "Brief implementation handoff based on verified findings"
+      ],
+      "author_review": null
+    }
   },
   "alpha_stage_history": [
     {
