@@ -122,7 +122,7 @@
     "section_label": "Плавные переходы по всей странице",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Плавные переходы по всей странице” v0.1 в режиме Alpha без защищенного контроллера",
@@ -355,8 +355,73 @@
     ],
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PENDING",
-    "result": null
+    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
+    "result": {
+      "version": "0.1",
+      "format": "standalone_html",
+      "sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
+      "artifact": {
+        "filename": "VTB-Arena-VIP-Continuity-v0.1.html",
+        "library_file_id": "libfile_fde3_f-ee13bef4192c819187a60904a19ff023_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "library_version": 0
+      },
+      "criteria": {
+        "CONT1": "PASS_INTERNAL_REVIEW",
+        "CONT2": "PASS_INTERNAL_REVIEW",
+        "CONT3": "PASS_INTERNAL_REVIEW",
+        "CONT4": "PASS_INTERNAL_REVIEW"
+      },
+      "checks": {
+        "browser": "Chrome on Windows",
+        "viewports": [
+          [
+            320,
+            640
+          ],
+          [
+            360,
+            640
+          ],
+          [
+            390,
+            844
+          ],
+          [
+            667,
+            375
+          ],
+          [
+            768,
+            1024
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "visual_review": [
+          [
+            390,
+            844
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "dec_ledger_sha256": "500030747e58afc8a8cd11157e255d97b320c9113a462b836e7d1521b5a75969",
+        "enforcement": "NOT_ENFORCED",
+        "verified": [
+          "Eight joins across nine sections share one navy canvas and no full-width borders; subtle HERO fade.",
+          "Shared width and vertical rhythm. Functionally useful local light card surfaces retained.",
+          "CSS-only change; all body markup and scripts byte-identical to accepted HERO v0.6.",
+          "No horizontal overflow including prior 320px issue; cover, HERO actions, menu context, simulated form submission, game and afisha regression checked."
+        ],
+        "production_validation": "NOT_STARTED",
+        "release_and_CMS": "NOT_CHECKED"
+      },
+      "author_review": null
+    }
   },
   "alpha_stage_history": [
     {
