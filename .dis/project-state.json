@@ -123,7 +123,7 @@
     "section_label": "Арена с другой стороны",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать “Арена с другой стороны” v0.1 в режиме Alpha без защищенного контроллера",
@@ -336,7 +336,7 @@
     ],
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PENDING",
+    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
     "result": {
       "version": "0.2",
       "format": "standalone_html",
@@ -422,7 +422,15 @@
         "production_validation": "NOT_STARTED",
         "release_and_CMS": "NOT_CHECKED"
       },
-      "author_review": null
+      "author_review": {
+        "stage": "guest_services_section",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.2",
+        "artifact_sha256": "2add7c3b8a023ae2d037546657868c11a5626271f04c1dfb1fe6b24bafecc082",
+        "scope": "P05 «Арена с другой стороны» door-card design and its three guest actions.",
+        "operator_wording": "Принимаю “Арена с другой стороны” v0.2",
+        "trusted_receipt": null
+      }
     },
     "result_history": [
       {
