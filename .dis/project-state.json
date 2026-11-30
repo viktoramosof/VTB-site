@@ -121,8 +121,12 @@
     "stage": "reference_intelligence",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать поиск референсов v0.1 в режиме Alpha",
+      "trusted_receipt": null
+    },
     "scope": "Find structurally comparable whole pages and transferable visual and interaction mechanisms for the accepted VIP portal",
     "sourcing": {
       "proposed": "External search, including cross-sector analogues; incorporate operator references if supplied.",
@@ -203,7 +207,11 @@
       }
     ],
     "deliverable": "One Reference Intelligence dossier and whole-page structure comparison with source evidence",
-    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED"
+    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+    "alpha_preflight": {
+      "source_texts_loaded": true,
+      "protected_dec_pre_exec": "NOT_CHECKED"
+    }
   },
   "alpha_stage_history": [
     {
