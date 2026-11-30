@@ -95,8 +95,19 @@
     "stage": "discovery",
     "packet_version": "0.4",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "operator_authorization": "Разрешаю начать Discovery v0.4 в режиме Alpha без защищенного контроллера",
-    "trusted_receipt": null
+    "trusted_receipt": null,
+    "result": {
+      "version": "0.1",
+      "sha256": "6a76ae311b778fa41fe9142318a7509e4c76a9209afb0239d945f2f0fc563c6a",
+      "internal_critical_review": "COMPLETE",
+      "rqc_001": "STRUCTURE_READY_FOR_EDITORIAL_REVIEW",
+      "stage_guard": "READY_FOR_HUMAN_RESEARCH_REVIEW",
+      "source_docx_binary_sha256": "NOT_CHECKED",
+      "protected_dec_pre_exec": "NOT_CHECKED",
+      "production_validation": "NOT_STARTED",
+      "author_review": null
+    }
   }
 }
