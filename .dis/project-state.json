@@ -345,12 +345,12 @@
     "native_tool_enforcement": "NOT_ENFORCED",
     "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
     "result": {
-      "version": "0.4",
+      "version": "0.5",
       "format": "standalone_html",
-      "sha256": "96d627fef447263c359b1cbb11c99bab668fbe1f727a396b9f40e0b7589ab086",
+      "sha256": "6d34c752285bccd44975a747dbd6adc2f34e4b2ccf8c2e519cee289cd3632ed3",
       "artifact": {
-        "filename": "VTB-Arena-VIP-HERO-v0.4.html",
-        "library_file_id": "libfile_fde3_f-ba4da7bbada48191ae6dc6806e1ab10f_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "filename": "VTB-Arena-VIP-HERO-v0.5.html",
+        "library_file_id": "libfile_fde3_f-1e6d62912a9c8191876428e638abd178_7a21fd50f6dc8191aa3f6d708d6e2749",
         "library_version": 0
       },
       "criteria": {
@@ -397,20 +397,91 @@
             900
           ]
         ],
-        "dec_ledger_sha256": "88c38fe42f973a7d080cf153ca69b7a74e9ac1669d1f2328f6221c7db1e14599",
+        "dec_ledger_sha256": "a6e147b3ec407503b501eb263073385e479414462eef64ecca60a86b84ef6ec1",
         "enforcement": "NOT_ENFORCED",
-        "asset_note": "Desktop scene reconstructed from operator reference. Desktop plaque visual reused from accepted v0.2 via clipped layer; prior approved mobile artwork retained. Independent official vector/file not verified. Production media review remains open.",
+        "asset_note": "Desktop scene reconstructed from operator reference. Desktop plaque visual reused from accepted v0.2 via clipped layer; prior approved mobile artwork retained. Independent official vector/file not verified. Production media review remains open. New menu cover is a generated concept layer fitted to the existing menu on both images.",
         "verified": [
           "Full-bleed desktop panorama and separate mobile frame",
           "Two captioned callouts positioned by physical objects, no control overlap, 44px targets, touch and keyboard access",
           "Menu anchor focuses menu. Manager opens current P07 composer with general context",
-          "Game and no-image fallback work. Header and P03 onward remain byte-identical."
+          "Game and no-image fallback work. Header and P03 onward remain byte-identical.",
+          "Mobile CTAs have equal width and height and no leader lines at 320, 360, 390 and 720px. Desktop leaders still present and point to the same objects. Perspective cover renders on both source frames."
         ],
         "production_validation": "NOT_STARTED",
         "release_and_CMS": "NOT_CHECKED"
       },
-      "author_review": null
-    }
+      "author_review": null,
+      "revision_scope": "Mobile leaders removed and both mobile CTA targets made equal. Menu cover restyled with blue/cyan brand-inspired graphics on both photo compositions."
+    },
+    "result_history": [
+      {
+        "version": "0.4",
+        "format": "standalone_html",
+        "sha256": "96d627fef447263c359b1cbb11c99bab668fbe1f727a396b9f40e0b7589ab086",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-HERO-v0.4.html",
+          "library_file_id": "libfile_fde3_f-ba4da7bbada48191ae6dc6806e1ab10f_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "HREF1": "PASS_INTERNAL_REVIEW",
+          "HREF2": "PASS_INTERNAL_REVIEW",
+          "HREF3": "PASS_INTERNAL_REVIEW",
+          "HREF4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              320,
+              640
+            ],
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              720,
+              900
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "visual_review": [
+            [
+              360,
+              640
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "dec_ledger_sha256": "88c38fe42f973a7d080cf153ca69b7a74e9ac1669d1f2328f6221c7db1e14599",
+          "enforcement": "NOT_ENFORCED",
+          "asset_note": "Desktop scene reconstructed from operator reference. Desktop plaque visual reused from accepted v0.2 via clipped layer; prior approved mobile artwork retained. Independent official vector/file not verified. Production media review remains open.",
+          "verified": [
+            "Full-bleed desktop panorama and separate mobile frame",
+            "Two captioned callouts positioned by physical objects, no control overlap, 44px targets, touch and keyboard access",
+            "Menu anchor focuses menu. Manager opens current P07 composer with general context",
+            "Game and no-image fallback work. Header and P03 onward remain byte-identical."
+          ],
+          "production_validation": "NOT_STARTED",
+          "release_and_CMS": "NOT_CHECKED"
+        },
+        "author_review": null
+      }
+    ]
   },
   "alpha_stage_history": [
     {
