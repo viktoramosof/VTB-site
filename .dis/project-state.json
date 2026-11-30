@@ -121,7 +121,7 @@
     "stage": "market_competitive",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "operator_wording": "Разрешаю начать конкурентное исследование v0.1 в режиме Alpha без защищенного контроллера",
       "kind": "PROCEDURAL_ALPHA",
@@ -180,6 +180,20 @@
     "alpha_preflight": {
       "input_texts_loaded": true,
       "protected_dec_pre_exec": "NOT_CHECKED"
+    },
+    "result": {
+      "version": "0.1",
+      "sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
+      "criteria": {
+        "MC1": "PASS_INTERNAL_REVIEW",
+        "MC2": "PASS_INTERNAL_REVIEW",
+        "MC3": "PASS_INTERNAL_REVIEW",
+        "MC4": "PASS_INTERNAL_REVIEW"
+      },
+      "source_docx_binary_sha256": "NOT_CHECKED",
+      "protected_dec_pre_exec": "NOT_CHECKED",
+      "production_validation": "NOT_STARTED",
+      "author_review": null
     }
   }
 }
