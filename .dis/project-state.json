@@ -457,6 +457,24 @@
         "scope": "Final integrated VIP portal design concept reviewed in Full-Page Review v0.1, with separate footer design waived. Delivery scope is the same standalone HTML and a brief implementation handoff.",
         "operator_wording": "принимаю финальную концепцию v0.1",
         "trusted_receipt": null
+      },
+      "delivery": {
+        "status": "DELIVERED",
+        "scope": "Approved standalone HTML and brief development handoff",
+        "approval_commit": "db4fabdc3be28210145f636bb989fafad606863d",
+        "html": {
+          "filename": "VTB-Arena-VIP-Continuity-v0.1.html",
+          "library_file_id": "libfile_fde3_f-ee13bef4192c819187a60904a19ff023_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0,
+          "sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9"
+        },
+        "handoff": {
+          "filename": "VTB-Arena-VIP-Handoff-v0.1.md",
+          "library_file_id": "libfile_fde3_f-b86db57588cc819185f7fbd72a1e6902_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0,
+          "sha256": "476c80aab28e954d50a7c7f03c406bf30c5d3438d63c21a361256815c6c1c4be"
+        },
+        "production_status": "NOT_STARTED"
       }
     }
   },
