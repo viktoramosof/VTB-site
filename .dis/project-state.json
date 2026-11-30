@@ -121,7 +121,7 @@
     "stage": "creative_synthesis",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать Creative Synthesis v0.1 в режиме Alpha без защищенного контроллера",
@@ -294,7 +294,14 @@
       "protected_dec_pre_exec": "NOT_CHECKED",
       "procedural_dec_pre_exec": "PENDING_FOR_HERO",
       "blockers": [],
-      "author_review": null
+      "author_review": {
+        "stage": "creative_synthesis",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.2",
+        "scope": "Creative Synthesis Packet v0.2 including the HERO brief, proposed production route and QA criteria",
+        "operator_wording": "Принимаю Creative Synthesis v0.2",
+        "trusted_receipt": null
+      }
     },
     "previous_results": [
       {
