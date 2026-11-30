@@ -123,7 +123,7 @@
     "section_label": "Связь с менеджером",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать “Связь с менеджером” v0.1 в режиме Alpha без защищенного контроллера",
@@ -393,7 +393,15 @@
         "production_validation": "NOT_STARTED",
         "release_and_CMS": "NOT_CHECKED"
       },
-      "author_review": null,
+      "author_review": {
+        "stage": "manager_contact_section",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.4",
+        "artifact_sha256": "a8a668c3ecffc2105d57bdb2af924434ae93704b16704de31da5aa2f65ca5b47",
+        "scope": "P07 «Связь с менеджером» — interactive bell, single-note composer and contextual entry paths in Alpha preview.",
+        "operator_wording": "Принимаю “Связь с менеджером” v0.4",
+        "trusted_receipt": null
+      },
       "revision_scope": "P07 concept iteration: interactive bell scene reveals a single-message composer. Explicit relaxation of the prototype form layout. Contextual entries still pass internal routing topic and editable text."
     },
     "result_history": [
