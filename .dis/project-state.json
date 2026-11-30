@@ -123,8 +123,12 @@
     "section_label": "HERO",
     "packet_version": "0.4",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать HERO v0.4 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "Targeted return to the full-bleed VIP lounge HERO based on the operator's two-frame reference. Use the upper image as reference for brand wall and object-linked actions, the lower image as reference for architecture, seating and restraint. Preserve the rest of the HTML.",
     "inputs": {
       "route": "A",
