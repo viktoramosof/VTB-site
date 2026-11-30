@@ -118,16 +118,14 @@
     }
   },
   "alpha_next_stage_candidate": {
-    "stage": "hero_visual_concept",
+    "stage": "events_section",
+    "section_id": "P03",
+    "section_label": "Скоро на арене",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROCEDURAL_REVIEW_ACCEPTED",
-    "start_authorization": {
-      "kind": "PROCEDURAL_ALPHA",
-      "operator_wording": "Разрешаю начать HERO v0.1 в режиме Alpha без защищенного контроллера",
-      "trusted_receipt": null
-    },
-    "scope": "First visual composition of the HERO section (P02; HCA/FA-01 section assembly) of the full VIP portal under route A. P01 header and transition to P03 are context only. Excludes visual assembly of subsequent sections, full-page FA-02, production integration and publication.",
+    "status": "AWAITING_EXPLICIT_START_AUTHORIZATION",
+    "start_authorization": null,
+    "scope": "HCA/FA-01 visual assembly of P03 'Скоро на арене' and its transition from accepted HERO and toward P04 in a shared review preview. Subsequent sections remain prototype context. Excludes production event feed, CMS integration, publishing and full-page FA-02.",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
       "discovery_result_version": "0.1",
@@ -204,7 +202,35 @@
         },
         "approval_commit": "d611e6361471ef6115ecc65e1be8311958233fa2",
         "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
-      }
+      },
+      "hero": {
+        "version": "0.2",
+        "sha256": "d5dc523b703097684435c05f8d16af192797039aced39da32a34bd89ec9b306b",
+        "archive_sha256": "1afb9d94c0e68db22ae4690dfcc7a95ec4b18c0708dc58b8f3c853fe1fcd7782",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-HERO-v0.2.zip",
+          "library_file_id": "libfile_fde3_f-23c5179efbac8191bb07e0496670e913_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "approval_commit": "6695a5dc0f74473bc77d11da8602f1046007ca8c",
+        "acceptance": "PROCEDURAL_REVIEW_ACCEPTED",
+        "operator_visual_selection": "wide_table"
+      },
+      "applicable_synthesis_requirements": [
+        "CS-R01",
+        "CS-R02",
+        "CS-R05",
+        "CS-R06",
+        "CS-R08",
+        "CS-R11",
+        "CS-R12",
+        "CS-R13"
+      ],
+      "seed_components": [
+        "EVT-01",
+        "EVT-02"
+      ],
+      "official_event_list": "https://vtb-arena.com/poster/"
     },
     "production_route": {
       "primary": "R2_VISUAL_TO_CODE",
@@ -255,139 +281,36 @@
     ],
     "acceptance_criteria": [
       {
-        "id": "HERO1",
+        "id": "EV1",
         "class": "REQUIRED",
-        "criterion": "Demonstrate a coherent brand-linked composition: light header context, dark blue editorial HERO, one representative arena visual, clear Cyrillic H1 and brief copy, and transition to the light event section. Inspect rendered mobile and desktop compositions for hierarchy, photo crop and proprietary continuity without unverified brand claims."
+        "criterion": "Assemble a light, scannable events section. Each populated card has a date, title, time when known and one clearly labelled detail link; optional event poster must be source-grounded or explicitly illustrative in preview."
       },
       {
-        "id": "HERO2",
+        "id": "EV2",
         "class": "REQUIRED",
-        "criterion": "At 360 × 640, place text and both actions before the photo and keep the main action in the first viewport; inspect at 768 px and 1440 × 900. Verify no clipping or horizontal scroll, visible focus, text contrast and 44 px action targets. Verify fallback with unloaded photo and reduced-motion behavior."
+        "criterion": "Verify event-detail and official all-events destinations at execution time. Show an honest empty state with the official program link when no events are confirmed, and maintain readable layout when a poster is unavailable."
       },
       {
-        "id": "HERO3",
+        "id": "EV3",
         "class": "REQUIRED",
-        "criterion": "In verification HTML use live copy and controls. Verify actions open menu and manager anchors in prototype-equivalent context, and floating game control remains secondary and does not overlap primary actions, respecting safe area and focus return after closing the dialog."
+        "criterion": "Audit actual section and transitions at 360 px, tablet and desktop for readable dates and long titles, interaction, tap targets, keyboard focus, contrast and no overflow. Preserve the accepted nine-section order, wide-table HERO and guest routes, and inspect P02-to-P03 and P03-to-P04 seams."
       },
       {
-        "id": "HERO4",
+        "id": "EV4",
         "class": "REQUIRED",
-        "criterion": "Tie the actual result to approved synthesis requirement IDs, retained Art Direction and accepted Seed UI Kit. Record verified or provisional media, mark temporary visual accurately and capture QA and pending checks. No production claims, source publication or production testing."
+        "criterion": "Tie result to approved sources and relevant synthesis IDs. Keep CMS, content feed and update cadence open pending evidence. Preserve H1–H8 for production-domain validation and document illustrative assets and unperformed release checks."
       }
     ],
+    "deliverable": "One integrated Alpha review preview with the new events section, populated and empty examples, and observed mobile and desktop QA evidence.",
     "open_items": [
-      "Check availability and rights for real arena media and verified brand assets before production; if unavailable, use only clearly marked illustrative media in preview with a neutral alternative treatment or stop where required by DEC.",
-      "Resolve controller-independent procedural DEC mapping after explicit Alpha start, before any visual or HTML production.",
-      "Full-page FA-02, production browser coverage and validation of H1–H8 remain later work."
+      "Recheck available official event records and poster rights after stage authorization.",
+      "Event limit, CMS feed shape and publishing cadence are open.",
+      "Complete procedural DEC before creating or changing the sections."
     ],
-    "deliverable": "One proposed HERO composition shown at mobile and desktop sizes, verified responsive HTML preview limited to the HERO and its scenario context, and QA record for author review.",
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
-    "result": {
-      "version": "0.2",
-      "format": "standalone_html_and_review_zip",
-      "sha256": "d5dc523b703097684435c05f8d16af192797039aced39da32a34bd89ec9b306b",
-      "archive_sha256": "1afb9d94c0e68db22ae4690dfcc7a95ec4b18c0708dc58b8f3c853fe1fcd7782",
-      "artifact": {
-        "filename": "VTB-Arena-VIP-HERO-v0.2.zip",
-        "library_file_id": "libfile_fde3_f-23c5179efbac8191bb07e0496670e913_7a21fd50f6dc8191aa3f6d708d6e2749",
-        "library_version": 0
-      },
-      "criteria": {
-        "HERO1": "PASS_INTERNAL_REVIEW_OPERATOR_REVISED_COMPOSITION",
-        "HERO2": "PASS_INTERNAL_REVIEW_OPERATOR_REVISED_BUTTON_PLACEMENT",
-        "HERO3": "PASS_INTERNAL_REVIEW",
-        "HERO4": "PASS_INTERNAL_REVIEW"
-      },
-      "checks": {
-        "browser": "Chrome on Windows",
-        "viewports": [
-          [
-            360,
-            640
-          ],
-          [
-            390,
-            844
-          ],
-          [
-            768,
-            1024
-          ],
-          [
-            1440,
-            900
-          ]
-        ],
-        "mobile_and_desktop_assets": "Separate generated illustrative frames. Provisional photographed logo based on operator reference.",
-        "responsive_image_actions_and_keyboard": true,
-        "game_and_inherited_context_verified": true,
-        "qa_filename": "HERO-QA-v0.2.md",
-        "release_browser_matrix_and_production_validation": "NOT_CHECKED"
-      },
-      "production_route": "R2_VISUAL_TO_CODE",
-      "operator_visual_selection": "wide_table",
-      "author_review": {
-        "stage": "hero_visual_concept",
-        "status": "PROCEDURAL_REVIEW_ACCEPTED",
-        "result_version": "0.2",
-        "scope": "Interactive HERO with wide table and separate desktop/mobile compositions, including the operator-directed full-bleed layout and overlaid working buttons.",
-        "operator_wording": "утверждаем\nпереходим к следующему этапу",
-        "trusted_receipt": null
-      }
-    },
-    "previous_results": [
-      {
-        "version": "0.1",
-        "format": "standalone_html_and_review_zip",
-        "sha256": "3d623de315935b773a53ee944f8ccc19d515499c0def1935e4b7f91ab40b522a",
-        "archive_sha256": "b95d12fd340e7d654776d3c8e6b367e33a270cc8ef02c397b84bcf382ba9ced2",
-        "artifact": {
-          "filename": "VTB-Arena-VIP-HERO-v0.1.zip",
-          "library_file_id": "libfile_fde3_f-8178dbeb61708191865cedbcf9c9c7a8_7a21fd50f6dc8191aa3f6d708d6e2749",
-          "library_version": 0
-        },
-        "criteria": {
-          "HERO1": "PASS_INTERNAL_REVIEW",
-          "HERO2": "PASS_INTERNAL_REVIEW",
-          "HERO3": "PASS_INTERNAL_REVIEW",
-          "HERO4": "PASS_INTERNAL_REVIEW"
-        },
-        "checks": {
-          "browser": "Chrome 158.0.8127.37 Windows",
-          "viewports": [
-            [
-              360,
-              640
-            ],
-            [
-              768,
-              1024
-            ],
-            [
-              1440,
-              900
-            ]
-          ],
-          "mobile_primary_bottom_px": 320,
-          "mobile_photo_top_px": 412,
-          "minimum_sampled_hero_text_contrast": 11.61,
-          "secondary_boundary_contrast": 4.93,
-          "contrast_focus_targets_and_reduced_motion_verified": true,
-          "anchors_dialog_context_states_and_offline_preview_verified": true,
-          "photography": "AI-generated illustrative arena interior, labelled in preview; venue identity and media rights not claimed",
-          "brand_assets": "Provisional wordmark and working Seed UI Kit tokens; release asset verification pending",
-          "cms_and_release_browser_matrix": "NOT_CHECKED",
-          "dec_ledger_sha256": "59a77525dc889656513b8f425dcdc90dbe70f7b6076e10f7b31310f69ec5a174",
-          "qa_filename": "HERO-QA-v0.1.md",
-          "production_validation": "NOT_STARTED"
-        },
-        "production_route": "R2_VISUAL_TO_CODE",
-        "author_review": null,
-        "review_state": "SUPERSEDED"
-      }
-    ]
+    "procedural_dec_pre_exec": "PENDING",
+    "result": null
   },
   "alpha_stage_history": [
     {
@@ -1520,6 +1443,278 @@
           "blockers": [
             "Original brief DOCX bytes could not be retrieved to calculate SHA-256; read complete extracted text and verified original file ID and version."
           ],
+          "author_review": null,
+          "review_state": "SUPERSEDED"
+        }
+      ]
+    },
+    {
+      "stage": "hero_visual_concept",
+      "packet_version": "0.1",
+      "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
+      "status": "PROCEDURAL_REVIEW_ACCEPTED",
+      "start_authorization": {
+        "kind": "PROCEDURAL_ALPHA",
+        "operator_wording": "Разрешаю начать HERO v0.1 в режиме Alpha без защищенного контроллера",
+        "trusted_receipt": null
+      },
+      "scope": "First visual composition of the HERO section (P02; HCA/FA-01 section assembly) of the full VIP portal under route A. P01 header and transition to P03 are context only. Excludes visual assembly of subsequent sections, full-page FA-02, production integration and publication.",
+      "inputs": {
+        "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
+        "discovery_result_version": "0.1",
+        "discovery_result_sha256": "6a76ae311b778fa41fe9142318a7509e4c76a9209afb0239d945f2f0fc563c6a",
+        "brief_version": "0",
+        "brief_binary_sha256": "773c23f3ff67276d894bf4e0a8541b6e1bf82a9ce13ab5bc8201c4347e734295",
+        "inherited_decisions": [
+          "REF-01",
+          "HYP-01"
+        ],
+        "competitive_result_version": "0.1",
+        "competitive_result_sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
+        "all_discovery_hypotheses": "OPEN_PENDING_PRODUCTION_TESTS",
+        "semantic_result_version": "0.3",
+        "semantic_result_sha256": "3e2a1ca7b9fb4699aa2246475c06e017488f6ccc68dbd2fcb89bd4fff56246dd",
+        "section_order": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P09",
+          "P06",
+          "P07",
+          "P08"
+        ],
+        "prototype_result_version": "0.1",
+        "prototype_result_sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c",
+        "reference_result_version": "0.1",
+        "reference_result_sha256": "74c006b8d7b43410a0369eb667231d3f4497b03bda40723262a6cf4a93debe83",
+        "operator_reference_selection": [
+          {
+            "id": "R1",
+            "name": "Florida Panthers Suite HQ",
+            "role": "Closest whole-page structural analogue; retain the accepted VIP portal structure and guest journeys."
+          },
+          {
+            "id": "R7",
+            "name": "Official VTB Arena website",
+            "role": "Brand baseline for identity, approved type and color, header/footer and event presentation."
+          },
+          {
+            "id": "R2",
+            "name": "Meliá Da Nang Digital Guest Directory",
+            "role": "Quick guest actions and service presentation."
+          },
+          {
+            "id": "R6",
+            "name": "Climate Pledge Arena Get in Touch",
+            "role": "Dedicated form heading and clearly labelled fields."
+          }
+        ],
+        "art_direction_result_version": "0.1",
+        "art_direction_result_sha256": "7267d45274275d99fd566bf391d21094ee2c66644f7a2215adb2e10eca62b5e4",
+        "operator_art_direction": {
+          "id": "arena_guest_portal",
+          "label": "Портал гостя арены"
+        },
+        "brand_tokens_and_asset_rights": "PENDING_SOURCE_VERIFICATION",
+        "seed_ui_kit": {
+          "version": "0.3",
+          "sha256": "e9c86bee6b29c5325aa9557ba55b0bd4ce440108a1c362f89b66e69bea52528d",
+          "approval_commit": "918805c965334d2abfbd95ac3f11ea2eca854b80",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "route": "A",
+        "creative_synthesis": {
+          "version": "0.2",
+          "sha256": "d75222e4a6e651eb4f1d8cd0692a1827cd69d860994dd5d3ed169ab3ba2fa7a4",
+          "artifact": {
+            "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.2.md",
+            "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 1
+          },
+          "approval_commit": "d611e6361471ef6115ecc65e1be8311958233fa2",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        }
+      },
+      "production_route": {
+        "primary": "R2_VISUAL_TO_CODE",
+        "fallback": "R1_DIRECT_CODE",
+        "selection_basis": "Primary route recommended in the accepted Creative Synthesis; verify feasibility before execution and record any switch."
+      },
+      "prompt_sources": [
+        {
+          "path": "prompts/pcs-stage-start-v1.1.md",
+          "git_blob_sha": "68c34e1d8c6ea12d47e113921e51e37781e8b7f6"
+        },
+        {
+          "path": "methodology/document-to-execution-contract.md",
+          "git_blob_sha": "64c0788ed8c6964b6bac19ff2335ec2c29f87409"
+        },
+        {
+          "path": "methodology/stage-transition-guard.md",
+          "git_blob_sha": "17bc292d75d7a7ca97c54aee45ac9bece1e0337f"
+        },
+        {
+          "path": "prompts/mobile-first-design.md",
+          "git_blob_sha": "c8b440bff314667da3f314ab1baa740e63a97c58"
+        },
+        {
+          "path": "methodology/full-landing-continuity.md",
+          "git_blob_sha": "0500177c99684b2f938527b0238298b237182a05"
+        },
+        {
+          "path": "methodology/production-routing.md",
+          "git_blob_sha": "43a299080c9daf7b74a3ca43225869c2a6842e5e"
+        },
+        {
+          "path": "methodology/dis-master-process-v1.md",
+          "git_blob_sha": "092687e190915bd614b132a99c48c680daed3a98"
+        },
+        {
+          "path": "methodology/human-guided-creative-frankenstein.md",
+          "git_blob_sha": "1a038e89edf3fb64b2ea87be0c2347e606e52ce0"
+        },
+        {
+          "path": "methodology/ui-kit-gate.md",
+          "git_blob_sha": "90af980bb13c5ba6b3d560c4ccf0125159c8e679"
+        },
+        {
+          "path": "prompts/pcs-stage-result-v1.1.md",
+          "git_blob_sha": "6f961502d21386c1628543b3da0a6b6d885f5573"
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "HERO1",
+          "class": "REQUIRED",
+          "criterion": "Demonstrate a coherent brand-linked composition: light header context, dark blue editorial HERO, one representative arena visual, clear Cyrillic H1 and brief copy, and transition to the light event section. Inspect rendered mobile and desktop compositions for hierarchy, photo crop and proprietary continuity without unverified brand claims."
+        },
+        {
+          "id": "HERO2",
+          "class": "REQUIRED",
+          "criterion": "At 360 × 640, place text and both actions before the photo and keep the main action in the first viewport; inspect at 768 px and 1440 × 900. Verify no clipping or horizontal scroll, visible focus, text contrast and 44 px action targets. Verify fallback with unloaded photo and reduced-motion behavior."
+        },
+        {
+          "id": "HERO3",
+          "class": "REQUIRED",
+          "criterion": "In verification HTML use live copy and controls. Verify actions open menu and manager anchors in prototype-equivalent context, and floating game control remains secondary and does not overlap primary actions, respecting safe area and focus return after closing the dialog."
+        },
+        {
+          "id": "HERO4",
+          "class": "REQUIRED",
+          "criterion": "Tie the actual result to approved synthesis requirement IDs, retained Art Direction and accepted Seed UI Kit. Record verified or provisional media, mark temporary visual accurately and capture QA and pending checks. No production claims, source publication or production testing."
+        }
+      ],
+      "open_items": [
+        "Check availability and rights for real arena media and verified brand assets before production; if unavailable, use only clearly marked illustrative media in preview with a neutral alternative treatment or stop where required by DEC.",
+        "Resolve controller-independent procedural DEC mapping after explicit Alpha start, before any visual or HTML production.",
+        "Full-page FA-02, production browser coverage and validation of H1–H8 remain later work."
+      ],
+      "deliverable": "One proposed HERO composition shown at mobile and desktop sizes, verified responsive HTML preview limited to the HERO and its scenario context, and QA record for author review.",
+      "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+      "native_tool_enforcement": "NOT_ENFORCED",
+      "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
+      "result": {
+        "version": "0.2",
+        "format": "standalone_html_and_review_zip",
+        "sha256": "d5dc523b703097684435c05f8d16af192797039aced39da32a34bd89ec9b306b",
+        "archive_sha256": "1afb9d94c0e68db22ae4690dfcc7a95ec4b18c0708dc58b8f3c853fe1fcd7782",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-HERO-v0.2.zip",
+          "library_file_id": "libfile_fde3_f-23c5179efbac8191bb07e0496670e913_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "HERO1": "PASS_INTERNAL_REVIEW_OPERATOR_REVISED_COMPOSITION",
+          "HERO2": "PASS_INTERNAL_REVIEW_OPERATOR_REVISED_BUTTON_PLACEMENT",
+          "HERO3": "PASS_INTERNAL_REVIEW",
+          "HERO4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "mobile_and_desktop_assets": "Separate generated illustrative frames. Provisional photographed logo based on operator reference.",
+          "responsive_image_actions_and_keyboard": true,
+          "game_and_inherited_context_verified": true,
+          "qa_filename": "HERO-QA-v0.2.md",
+          "release_browser_matrix_and_production_validation": "NOT_CHECKED"
+        },
+        "production_route": "R2_VISUAL_TO_CODE",
+        "operator_visual_selection": "wide_table",
+        "author_review": {
+          "stage": "hero_visual_concept",
+          "status": "PROCEDURAL_REVIEW_ACCEPTED",
+          "result_version": "0.2",
+          "scope": "Interactive HERO with wide table and separate desktop/mobile compositions, including the operator-directed full-bleed layout and overlaid working buttons.",
+          "operator_wording": "утверждаем\nпереходим к следующему этапу",
+          "trusted_receipt": null
+        }
+      },
+      "previous_results": [
+        {
+          "version": "0.1",
+          "format": "standalone_html_and_review_zip",
+          "sha256": "3d623de315935b773a53ee944f8ccc19d515499c0def1935e4b7f91ab40b522a",
+          "archive_sha256": "b95d12fd340e7d654776d3c8e6b367e33a270cc8ef02c397b84bcf382ba9ced2",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-HERO-v0.1.zip",
+            "library_file_id": "libfile_fde3_f-8178dbeb61708191865cedbcf9c9c7a8_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "criteria": {
+            "HERO1": "PASS_INTERNAL_REVIEW",
+            "HERO2": "PASS_INTERNAL_REVIEW",
+            "HERO3": "PASS_INTERNAL_REVIEW",
+            "HERO4": "PASS_INTERNAL_REVIEW"
+          },
+          "checks": {
+            "browser": "Chrome 158.0.8127.37 Windows",
+            "viewports": [
+              [
+                360,
+                640
+              ],
+              [
+                768,
+                1024
+              ],
+              [
+                1440,
+                900
+              ]
+            ],
+            "mobile_primary_bottom_px": 320,
+            "mobile_photo_top_px": 412,
+            "minimum_sampled_hero_text_contrast": 11.61,
+            "secondary_boundary_contrast": 4.93,
+            "contrast_focus_targets_and_reduced_motion_verified": true,
+            "anchors_dialog_context_states_and_offline_preview_verified": true,
+            "photography": "AI-generated illustrative arena interior, labelled in preview; venue identity and media rights not claimed",
+            "brand_assets": "Provisional wordmark and working Seed UI Kit tokens; release asset verification pending",
+            "cms_and_release_browser_matrix": "NOT_CHECKED",
+            "dec_ledger_sha256": "59a77525dc889656513b8f425dcdc90dbe70f7b6076e10f7b31310f69ec5a174",
+            "qa_filename": "HERO-QA-v0.1.md",
+            "production_validation": "NOT_STARTED"
+          },
+          "production_route": "R2_VISUAL_TO_CODE",
           "author_review": null,
           "review_state": "SUPERSEDED"
         }
