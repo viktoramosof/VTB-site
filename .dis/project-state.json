@@ -123,7 +123,7 @@
     "section_label": "Полезно и интересно",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать “Полезно и интересно” v0.1 в режиме Alpha без защищенного контроллера",
@@ -397,7 +397,15 @@
         "release_and_CMS": "NOT_CHECKED",
         "asset_note": "All three are generated concept scenes. Official route, access and rule information remains on the linked arena pages. Production asset review pending."
       },
-      "author_review": null,
+      "author_review": {
+        "stage": "visitor_information_section",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.3",
+        "artifact_sha256": "fd02ed694d3b89338425da0f56ec057773463c0dd1e03ddc28692adac46e40c3",
+        "scope": "P06 «Полезно и интересно», three photographic wayfinding tiles and official destinations.",
+        "operator_wording": "Принимаю “Полезно и интересно” v0.3",
+        "trusted_receipt": null
+      },
       "revision_scope": "P06 only. Add individually generated matched photographic scenes to Parking and Ticket Admission, preserving VIP composition and verified destinations."
     },
     "result_history": [
