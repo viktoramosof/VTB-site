@@ -327,12 +327,12 @@
     "native_tool_enforcement": "NOT_ENFORCED",
     "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
     "result": {
-      "version": "0.1",
+      "version": "0.2",
       "format": "standalone_html",
-      "sha256": "52daf342d81335b4f1af76856f1e1288d805714c215e22eab0d4c1343f077b12",
+      "sha256": "384d1fe03857deb2df12a63ca2bebbf03901d7d77190f4a3e583a1ac63813579",
       "artifact": {
-        "filename": "VTB-Arena-VIP-Guest-Menu-v0.1.html",
-        "library_file_id": "libfile_fde3_f-1ee8a23c7ea081919af6b84a7ada8f41_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "filename": "VTB-Arena-VIP-Guest-Menu-v0.2.html",
+        "library_file_id": "libfile_fde3_f-b6afd6896fb08191b09956883e73ea8b_7a21fd50f6dc8191aa3f6d708d6e2749",
         "library_version": 0
       },
       "criteria": {
@@ -377,10 +377,70 @@
         ],
         "dec_ledger_sha256": "222e06229c64b7dd4feed22007b0aa177f82c9bb4b53e15affc58cfd60019711",
         "production_validation": "NOT_STARTED",
-        "release_matrix_and_cms": "NOT_CHECKED"
+        "release_matrix_and_cms": "NOT_CHECKED",
+        "revision_qa": "Rendered desktop/mobile and Chrome checks at 360/390/768/1440 px for disclosure, set context x3, form states, existing calendar, unavailable image and horizontal layout."
       },
-      "author_review": null
-    }
+      "author_review": null,
+      "revision_scope": "P04 card design refinement. Original photos, ingredients, set links and neighbor sections retained. Featured fish set in dark navy center; compact layered paper panels on either side; horizontal tablet and stacked mobile presentation."
+    },
+    "previous_results": [
+      {
+        "version": "0.1",
+        "format": "standalone_html",
+        "sha256": "52daf342d81335b4f1af76856f1e1288d805714c215e22eab0d4c1343f077b12",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Guest-Menu-v0.1.html",
+          "library_file_id": "libfile_fde3_f-1ee8a23c7ea081919af6b84a7ada8f41_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "MEN1": "PASS_INTERNAL_REVIEW",
+          "MEN2": "PASS_INTERNAL_REVIEW",
+          "MEN3": "PASS_INTERNAL_REVIEW",
+          "MEN4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "sets": [
+            "Сет с закусками",
+            "Рыбный сет",
+            "Сет с десертами"
+          ],
+          "content_provenance": "Two set names and ingredients inherited from the prototype. Fish set proposed at operator request; lightly salted herring with red onion, rye croutons and pickled vegetables are unconfirmed example content. All three food images are generated concepts. No price, availability, or commercial ordering claims.",
+          "ingredients_and_context_verified": true,
+          "form_error_success_and_general_context_reset_verified": true,
+          "existing_hero_and_calendar_verified": true,
+          "photo_fallback_and_no_overflow_verified": true,
+          "seams_visual_reviewed": [
+            "P03 to P04",
+            "P04 to P05 provisional context"
+          ],
+          "dec_ledger_sha256": "222e06229c64b7dd4feed22007b0aa177f82c9bb4b53e15affc58cfd60019711",
+          "production_validation": "NOT_STARTED",
+          "release_matrix_and_cms": "NOT_CHECKED"
+        },
+        "author_review": null,
+        "review_state": "SUPERSEDED"
+      }
+    ]
   },
   "alpha_stage_history": [
     {
