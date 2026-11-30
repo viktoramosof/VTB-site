@@ -123,7 +123,7 @@
     "section_label": "Скоро на арене",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать “Скоро на арене” v0.1 в режиме Alpha без защищенного контроллера",
@@ -315,13 +315,12 @@
     "native_tool_enforcement": "NOT_ENFORCED",
     "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
     "result": {
-      "version": "0.1",
-      "format": "standalone_html_and_review_zip",
-      "sha256": "0d77d236d0680ecc265bc4e3f587d833a928a257d3134e4ecc6003b5838e6934",
-      "archive_sha256": "c27ec6c4713a82635fe5561082518043e28bcc77a3123109d935104d52da5471",
+      "version": "0.4",
+      "format": "standalone_html",
+      "sha256": "91908b4f7ca0c8a479f303b92c99c521b2b27f45c9d3d8a8fcbfc343e50110b7",
       "artifact": {
-        "filename": "VTB-Arena-VIP-Events-v0.1.zip",
-        "library_file_id": "libfile_fde3_f-29e35531c95c81918c2b12fd386a5240_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "filename": "VTB-Arena-VIP-Events-v0.4-HERO-v0.3.html",
+        "library_file_id": "libfile_fde3_f-746032e092748191bdc1cc1a7e0555f6_7a21fd50f6dc8191aa3f6d708d6e2749",
         "library_version": 0
       },
       "criteria": {
@@ -339,7 +338,7 @@
         ],
         "source_snapshot_date": "2026-11-30",
         "events_example_count": 3,
-        "feature_image": "Generated concert illustration from approved Seed UI Kit, visibly labeled",
+        "feature_image": "Generated concert and two hockey illustrations; provenance in project records.",
         "browser": "Chrome on Windows",
         "viewports": [
           [
@@ -361,13 +360,99 @@
         ],
         "baseline_hero_and_section_order_verified": true,
         "keyboard_targets_contrast_empty_image_fallback_and_overlap_verified": true,
-        "qa_filename": "AFISHA-QA-v0.1.md",
+        "qa_filename": null,
         "dec_ledger_sha256": "88d8b5440b7a2efa1f8597c49cec852d2d650909a5be5009a0d725e4477a7639",
         "production_feed_and_release_browsers": "NOT_CHECKED",
-        "production_validation": "NOT_STARTED"
+        "production_validation": "NOT_STARTED",
+        "qa_summary": "Chrome on Windows at 360/390/768/1440 px. Click, arrow navigation, link destinations, fallback and empty state, no overflow. Accepted fixture and URLs reused.",
+        "integrated_hero_revision": "0.3_PROPOSED_ONLY",
+        "protected_hero_version": "0.2"
       },
-      "author_review": null
-    }
+      "author_review": {
+        "stage": "events_section",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.4",
+        "scope": "P03 «Скоро на арене» and visitor-facing design of its date selector and event details only",
+        "operator_wording": "Принимаю “Скоро на арене” v0.4",
+        "trusted_receipt": null
+      },
+      "revision_scope": "P03 only: three chronological dates for editorial event selection and one event detail panel; concert initially selected. No visitor-facing illustration or prototype captions. The integrated preview includes HERO v0.3, a separately requested visual revision."
+    },
+    "previous_results": [
+      {
+        "version": "0.1",
+        "format": "standalone_html_and_review_zip",
+        "sha256": "0d77d236d0680ecc265bc4e3f587d833a928a257d3134e4ecc6003b5838e6934",
+        "archive_sha256": "c27ec6c4713a82635fe5561082518043e28bcc77a3123109d935104d52da5471",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Events-v0.1.zip",
+          "library_file_id": "libfile_fde3_f-29e35531c95c81918c2b12fd386a5240_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "EV1": "PASS_INTERNAL_REVIEW",
+          "EV2": "PASS_INTERNAL_REVIEW",
+          "EV3": "PASS_INTERNAL_REVIEW",
+          "EV4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "official_event_urls": [
+            "https://vtb-arena.com/poster/",
+            "https://vtb-arena.com/poster/mkhk-dinamo-g-moskva-mkhk-irbis-011226/",
+            "https://vtb-arena.com/poster/xxxi-tseremoniya-vrucheniya-natsionalnoy-muzykalnoy-premii-zolotoy-grammofon/",
+            "https://vtb-arena.com/poster/turnir-3kh3-kubok-pervogo-kanala/"
+          ],
+          "source_snapshot_date": "2026-11-30",
+          "events_example_count": 3,
+          "feature_image": "Generated concert illustration from approved Seed UI Kit, visibly labeled",
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "baseline_hero_and_section_order_verified": true,
+          "keyboard_targets_contrast_empty_image_fallback_and_overlap_verified": true,
+          "qa_filename": "AFISHA-QA-v0.1.md",
+          "dec_ledger_sha256": "88d8b5440b7a2efa1f8597c49cec852d2d650909a5be5009a0d725e4477a7639",
+          "production_feed_and_release_browsers": "NOT_CHECKED",
+          "production_validation": "NOT_STARTED"
+        },
+        "author_review": null,
+        "review_state": "SUPERSEDED"
+      },
+      {
+        "version": "0.2",
+        "sha256": "729e463e1a9b4d47f5f6d46795feb70553b0db3ff65973cec7af3e8b9d306af0",
+        "review_state": "SUPERSEDED",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Events-v0.2.html",
+          "library_file_id": "libfile_fde3_f-2bc59258714881918746ee25904c3b5c_7a21fd50f6dc8191aa3f6d708d6e2749"
+        }
+      },
+      {
+        "version": "0.3",
+        "sha256": "87a70d597bd67fd104ce5c3de66b45dcee6a8b5d30fadf10e5c802458fcc8065",
+        "review_state": "SUPERSEDED",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Events-v0.3-HERO-v0.3.html",
+          "library_file_id": "libfile_fde3_f-3dc75234d7a48191bf71a33c136be4af_7a21fd50f6dc8191aa3f6d708d6e2749"
+        }
+      }
+    ]
   },
   "alpha_stage_history": [
     {
