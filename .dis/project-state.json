@@ -7,7 +7,17 @@
   "stage_status": "READY_FOR_AUTHOR_REVIEW",
   "route": null,
   "history": [],
-  "decisions": [],
+  "decisions": [
+    {
+      "id": "REF-01",
+      "status": "OPERATOR_SELECTED",
+      "source": "procedural Bootstrap review v0.2",
+      "applies_to": "reference_intelligence",
+      "operator_wording": "Мы стараемся на этапе референсов найти страницу, полностью подходящую по структуре (это главный критерий)",
+      "priority": "PRIMARY",
+      "verification": "Compare whole pages with the agreed structure, including section coverage, hierarchy, and the main user path. Record matches and gaps. Use section-level references to supplement the closest full-page candidate if no full match is found."
+    }
+  ],
   "approved_input_decisions": [],
   "approved_start_sources": [],
   "acceptance_criteria": [
@@ -33,7 +43,27 @@
   "native_tool_enforcement": "NOT_ENFORCED",
   "next_stage_candidate": {
     "stage": "discovery",
-    "packet_version": "0.2",
-    "status": "PROPOSED"
+    "packet_version": "0.3",
+    "prior_packet_version": "0.2",
+    "status": "PROPOSED",
+    "inherited_decisions": [
+      "REF-01"
+    ],
+    "protected_preflight": {
+      "trusted_approval": "TRUSTED_APPROVAL_NOT_CONNECTED",
+      "source_binary_sha256": "NOT_CHECKED",
+      "dec_pre_exec": "NOT_CHECKED"
+    }
+  },
+  "procedural_review": {
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
+    "stage": "bootstrap",
+    "version": "0.2",
+    "audit_artifact_sha256": "07af76d614affdc7a916c6e95bc66efd6a03ae5b0eca49d68fede8ff7a23255d",
+    "scope": "Bootstrap / Intake / Project Configuration; operator-selected route A and the three scopes in the reviewed version",
+    "operator_acceptance": "принимаю, но с оговорками",
+    "operator_condition": "Мы стараемся на этапе референсов найти страницу, полностью подходящую по структуре (это главный критерий)",
+    "record_path": ".dis/project-state.json",
+    "trusted_receipt": null
   }
 }
