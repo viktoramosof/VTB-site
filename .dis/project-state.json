@@ -123,8 +123,12 @@
     "section_label": "Полезно и интересно",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать “Полезно и интересно” v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "HCA/FA-01 refinement of P06, seventh between P09 and P07. Design three useful official-site navigation tiles: VIP access, parking, ticket entry rules. Verify actual destinations and final phrasing during execution. Preserve adjacent sections; do not publish.",
     "inputs": {
       "route": "A",
