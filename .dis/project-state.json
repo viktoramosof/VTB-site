@@ -121,7 +121,7 @@
     "stage": "art_direction",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать арт-дирекшен v0.1 в режиме Alpha",
@@ -225,6 +225,48 @@
       "prior_artifact_hashes_verified": true,
       "stage_prompt_hash_verified": true,
       "protected_dec_pre_exec": "NOT_CHECKED"
+    },
+    "result": {
+      "version": "0.1",
+      "sha256": "7267d45274275d99fd566bf391d21094ee2c66644f7a2215adb2e10eca62b5e4",
+      "criteria": {
+        "AD1": "PASS_INTERNAL_REVIEW",
+        "AD2": "PASS_INTERNAL_REVIEW",
+        "AD3": "PASS_INTERNAL_REVIEW",
+        "AD4": "PASS_INTERNAL_REVIEW"
+      },
+      "directions": [
+        {
+          "id": "arena_guest_portal",
+          "label": "Портал гостя арены",
+          "status": "RECOMMENDED"
+        },
+        {
+          "id": "hospitality_directory",
+          "label": "Справочник гостеприимства",
+          "status": "ALTERNATIVE"
+        }
+      ],
+      "checks": {
+        "browser": "Chrome on Windows",
+        "document_viewports_px": [
+          360,
+          768,
+          1440
+        ],
+        "mobile_comparison_width_px": 360,
+        "comparisons": [
+          "HERO",
+          "dense menu"
+        ],
+        "all_nine_sections_mapped": true,
+        "provisional_assets_and_color": true,
+        "visual_inspection": "four composition sketches checked",
+        "browser_matrix_and_native_devices": "NOT_CHECKED"
+      },
+      "protected_dec_pre_exec": "NOT_CHECKED",
+      "production_validation": "NOT_STARTED",
+      "author_review": null
     }
   },
   "alpha_stage_history": [
