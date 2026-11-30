@@ -121,16 +121,20 @@
     "stage": "prototype",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Выбираю HTML и разрешаю начать прототип v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "Interactive low-fidelity prototype of the complete VIP portal for route A",
     "format_selection": {
-      "status": "AWAITING_OPERATOR_SELECTION",
+      "status": "OPERATOR_SELECTED",
       "recommended": "clickable_html",
       "alternatives": [
         "clickable_figma"
       ],
-      "selection": null
+      "selection": "clickable_html"
     },
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
@@ -197,7 +201,11 @@
       }
     ],
     "deliverable": "One inspectable, complete low-fidelity clickable prototype and short scenario verification record",
-    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED"
+    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+    "alpha_preflight": {
+      "input_texts_loaded": true,
+      "protected_dec_pre_exec": "NOT_CHECKED"
+    }
   },
   "alpha_stage_history": [
     {
