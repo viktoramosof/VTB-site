@@ -121,7 +121,7 @@
     "stage": "reference_intelligence",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать поиск референсов v0.1 в режиме Alpha",
@@ -211,6 +211,32 @@
     "alpha_preflight": {
       "source_texts_loaded": true,
       "protected_dec_pre_exec": "NOT_CHECKED"
+    },
+    "result": {
+      "version": "0.1",
+      "sha256": "74c006b8d7b43410a0369eb667231d3f4497b03bda40723262a6cf4a93debe83",
+      "criteria": {
+        "RI1": "PASS_INTERNAL_REVIEW",
+        "RI2": "PASS_INTERNAL_REVIEW",
+        "RI3": "PASS_INTERNAL_REVIEW",
+        "RI4": "PASS_INTERNAL_REVIEW"
+      },
+      "checks": {
+        "whole_pages_compared": 4,
+        "source_entries": 10,
+        "visual_reviews": 8,
+        "mobile_width_px": 390,
+        "mobile_visually_reviewed": 3,
+        "full_structural_match": "NOT_FOUND_IN_REVIEWED_SAMPLE",
+        "recommended_reference": "Florida Panthers Suite HQ",
+        "secondary_reference": "Melia Da Nang Digital Guest Directory",
+        "evidence": "Observe first-screen link layout, verify catering navigation and mobile overlay return; limitations recorded.",
+        "reference_depth": "SUFFICIENT_FOR_AUTHOR_REVIEW",
+        "source_capture": "manual_checkpoint_capture"
+      },
+      "protected_dec_pre_exec": "NOT_CHECKED",
+      "production_validation": "NOT_STARTED",
+      "author_review": null
     }
   },
   "alpha_stage_history": [
