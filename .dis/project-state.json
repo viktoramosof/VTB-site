@@ -188,8 +188,8 @@
       "protected_dec_pre_exec": "NOT_CHECKED"
     },
     "result": {
-      "version": "0.2",
-      "sha256": "953c27476c7b57fe2c85074cc9385cc81cece9d9e8ac1eedf0f261034413eef6",
+      "version": "0.3",
+      "sha256": "3e2a1ca7b9fb4699aa2246475c06e017488f6ccc68dbd2fcb89bd4fff56246dd",
       "criteria": {
         "SA1": "PASS_INTERNAL_REVIEW",
         "SA2": "PASS_INTERNAL_REVIEW",
@@ -200,7 +200,7 @@
       "protected_dec_pre_exec": "NOT_CHECKED",
       "production_validation": "NOT_STARTED",
       "author_review": null,
-      "revision_note": "Move the visible entry to the game before the manager form. Keep the floating entry available from the first screen. Both launch the same dialog."
+      "revision_note": "Place the visible game entry sixth, immediately after services and before useful information. Preserve the floating entry and all other section order."
     },
     "previous_results": [
       {
@@ -216,6 +216,22 @@
         "protected_dec_pre_exec": "NOT_CHECKED",
         "production_validation": "NOT_STARTED",
         "author_review": null,
+        "review_state": "SUPERSEDED"
+      },
+      {
+        "version": "0.2",
+        "sha256": "953c27476c7b57fe2c85074cc9385cc81cece9d9e8ac1eedf0f261034413eef6",
+        "criteria": {
+          "SA1": "PASS_INTERNAL_REVIEW",
+          "SA2": "PASS_INTERNAL_REVIEW",
+          "SA3": "PASS_INTERNAL_REVIEW",
+          "SA4": "PASS_INTERNAL_REVIEW"
+        },
+        "source_docx_binary_sha256": "NOT_CHECKED",
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "production_validation": "NOT_STARTED",
+        "author_review": null,
+        "revision_note": "Move the visible entry to the game before the manager form. Keep the floating entry available from the first screen. Both launch the same dialog.",
         "review_state": "SUPERSEDED"
       }
     ]
