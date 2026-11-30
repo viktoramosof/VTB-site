@@ -121,8 +121,12 @@
     "stage": "creative_synthesis",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "AWAITING_EXPLICIT_START_AUTHORIZATION",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать Creative Synthesis v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "Prepare the Creative Synthesis Packet and a proposed production route, with first execution scope limited to the HERO of the full nine-section VIP portal. No visual or production work in this stage.",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
