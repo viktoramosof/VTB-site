@@ -118,20 +118,12 @@
     }
   },
   "alpha_next_stage_candidate": {
-    "stage": "reference_intelligence",
+    "stage": "art_direction",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
-    "start_authorization": {
-      "kind": "PROCEDURAL_ALPHA",
-      "operator_wording": "Разрешаю начать поиск референсов v0.1 в режиме Alpha",
-      "trusted_receipt": null
-    },
-    "scope": "Find structurally comparable whole pages and transferable visual and interaction mechanisms for the accepted VIP portal",
-    "sourcing": {
-      "proposed": "External search, including cross-sector analogues; incorporate operator references if supplied.",
-      "primary_selection_rule": "REF-01: best whole-page structural match before supplemental section-level references."
-    },
+    "status": "PROPOSED",
+    "start_authorization": null,
+    "scope": "Global art direction for all sections of the accepted VIP portal",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
       "discovery_result_version": "0.1",
@@ -160,20 +152,36 @@
         "P08"
       ],
       "prototype_result_version": "0.1",
-      "prototype_result_sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c"
+      "prototype_result_sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c",
+      "reference_result_version": "0.1",
+      "reference_result_sha256": "74c006b8d7b43410a0369eb667231d3f4497b03bda40723262a6cf4a93debe83",
+      "operator_reference_selection": [
+        {
+          "id": "R1",
+          "name": "Florida Panthers Suite HQ",
+          "role": "Closest whole-page structural analogue; retain the accepted VIP portal structure and guest journeys."
+        },
+        {
+          "id": "R7",
+          "name": "Official VTB Arena website",
+          "role": "Brand baseline for identity, approved type and color, header/footer and event presentation."
+        },
+        {
+          "id": "R2",
+          "name": "Meliá Da Nang Digital Guest Directory",
+          "role": "Quick guest actions and service presentation."
+        },
+        {
+          "id": "R6",
+          "name": "Climate Pledge Arena Get in Touch",
+          "role": "Dedicated form heading and clearly labelled fields."
+        }
+      ]
     },
     "prompt_sources": [
       {
-        "path": "prompts/pcs-reference-intelligence-v1.1.md",
-        "sha256": "8a61816e6186267a2cf6413731918651bd6b31ed4d309afd61f0721af12687cf"
-      },
-      {
-        "path": ".agents/skills/dis-reference-intelligence/SKILL.md",
-        "sha256": "41e96586fbea6eb066b5701258a1dbc6fb281500da03c824ad4e5b1f51cfba4c"
-      },
-      {
-        "path": "methodology/reference-evidence-calibration.md",
-        "sha256": "8e63b470b7d3d979ccdbdb253da516b5fa1a677263cbc4b293e7b7e7f07a8a3a"
+        "path": "prompts/pcs-art-direction-v1.1.md",
+        "sha256": "e30fe1cd60889be90f1b079657474e7a4cc40d6294368ce240aedaa30167ab9d"
       },
       {
         "path": "prompts/pcs-stage-start-v1.1.md",
@@ -186,58 +194,28 @@
     ],
     "acceptance_criteria": [
       {
-        "id": "RI1",
+        "id": "AD1",
         "class": "REQUIRED",
-        "criterion": "Compare actual whole pages against all nine sections, their hierarchy and primary guest journeys in the accepted prototype. Prioritize a single full match; if unavailable show the closest inspected page, exact gaps and supplemental mechanisms."
+        "criterion": "Map the nine approved sections and priority guest actions to concrete visual mechanisms. Preserve the prototype order including the visible game entry sixth and portable mobile affordances."
       },
       {
-        "id": "RI2",
+        "id": "AD2",
         "class": "REQUIRED",
-        "criterion": "For shortlisted URLs record date, visible evidence, desktop and mobile view where available, tested interactions or access limits."
+        "criterion": "Demonstrate adaptation of the selected references with VTB Arena brand continuity. Identify unverified asset rights, access limitations and open decisions."
       },
       {
-        "id": "RI3",
+        "id": "AD3",
         "class": "REQUIRED",
-        "criterion": "Explain transferable composition, hierarchy, visual rhythm and interaction patterns with transformation and evidence; keep official brand baseline and identify rejected alternatives."
+        "criterion": "Compare meaningful visual alternatives on both HERO and a dense menu section, including 360 px behavior, and record the recommended direction for explicit operator choice."
       },
       {
-        "id": "RI4",
+        "id": "AD4",
         "class": "REQUIRED",
-        "criterion": "Deliver a sourced comparison, a recommended whole-page reference or transparent best available match, and implications for Art Direction. Keep untested hypotheses open under HYP-01."
+        "criterion": "Propose practical hierarchy, photography, typography, spacing, movement and form treatment for Seed UI Kit; keep H1–H8 open pending production validation."
       }
     ],
-    "deliverable": "One Reference Intelligence dossier and whole-page structure comparison with source evidence",
-    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
-    "alpha_preflight": {
-      "source_texts_loaded": true,
-      "protected_dec_pre_exec": "NOT_CHECKED"
-    },
-    "result": {
-      "version": "0.1",
-      "sha256": "74c006b8d7b43410a0369eb667231d3f4497b03bda40723262a6cf4a93debe83",
-      "criteria": {
-        "RI1": "PASS_INTERNAL_REVIEW",
-        "RI2": "PASS_INTERNAL_REVIEW",
-        "RI3": "PASS_INTERNAL_REVIEW",
-        "RI4": "PASS_INTERNAL_REVIEW"
-      },
-      "checks": {
-        "whole_pages_compared": 4,
-        "source_entries": 10,
-        "visual_reviews": 8,
-        "mobile_width_px": 390,
-        "mobile_visually_reviewed": 3,
-        "full_structural_match": "NOT_FOUND_IN_REVIEWED_SAMPLE",
-        "recommended_reference": "Florida Panthers Suite HQ",
-        "secondary_reference": "Melia Da Nang Digital Guest Directory",
-        "evidence": "Observe first-screen link layout, verify catering navigation and mobile overlay return; limitations recorded.",
-        "reference_depth": "SUFFICIENT_FOR_AUTHOR_REVIEW",
-        "source_capture": "manual_checkpoint_capture"
-      },
-      "protected_dec_pre_exec": "NOT_CHECKED",
-      "production_validation": "NOT_STARTED",
-      "author_review": null
-    }
+    "deliverable": "One Art Direction document with rationale, visual mechanisms, alternatives and handoff to Seed UI Kit",
+    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED"
   },
   "alpha_stage_history": [
     {
@@ -581,6 +559,157 @@
           "result_version": "0.1",
           "scope": "Approved low-fidelity HTML prototype, section order and demonstrated guest journeys for route A",
           "operator_wording": "согласовываем прототип",
+          "trusted_receipt": null
+        }
+      }
+    },
+    {
+      "stage": "reference_intelligence",
+      "packet_version": "0.1",
+      "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
+      "status": "PROCEDURAL_REVIEW_ACCEPTED",
+      "start_authorization": {
+        "kind": "PROCEDURAL_ALPHA",
+        "operator_wording": "Разрешаю начать поиск референсов v0.1 в режиме Alpha",
+        "trusted_receipt": null
+      },
+      "scope": "Find structurally comparable whole pages and transferable visual and interaction mechanisms for the accepted VIP portal",
+      "sourcing": {
+        "proposed": "External search, including cross-sector analogues; incorporate operator references if supplied.",
+        "primary_selection_rule": "REF-01: best whole-page structural match before supplemental section-level references."
+      },
+      "inputs": {
+        "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
+        "discovery_result_version": "0.1",
+        "discovery_result_sha256": "6a76ae311b778fa41fe9142318a7509e4c76a9209afb0239d945f2f0fc563c6a",
+        "brief_version": "0",
+        "brief_binary_sha256": "NOT_CHECKED",
+        "inherited_decisions": [
+          "REF-01",
+          "HYP-01"
+        ],
+        "competitive_result_version": "0.1",
+        "competitive_result_sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
+        "all_discovery_hypotheses": "OPEN_PENDING_PRODUCTION_TESTS",
+        "ui_kit": "NOT_YET_CREATED",
+        "semantic_result_version": "0.3",
+        "semantic_result_sha256": "3e2a1ca7b9fb4699aa2246475c06e017488f6ccc68dbd2fcb89bd4fff56246dd",
+        "section_order": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P09",
+          "P06",
+          "P07",
+          "P08"
+        ],
+        "prototype_result_version": "0.1",
+        "prototype_result_sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c"
+      },
+      "prompt_sources": [
+        {
+          "path": "prompts/pcs-reference-intelligence-v1.1.md",
+          "sha256": "8a61816e6186267a2cf6413731918651bd6b31ed4d309afd61f0721af12687cf"
+        },
+        {
+          "path": ".agents/skills/dis-reference-intelligence/SKILL.md",
+          "sha256": "41e96586fbea6eb066b5701258a1dbc6fb281500da03c824ad4e5b1f51cfba4c"
+        },
+        {
+          "path": "methodology/reference-evidence-calibration.md",
+          "sha256": "8e63b470b7d3d979ccdbdb253da516b5fa1a677263cbc4b293e7b7e7f07a8a3a"
+        },
+        {
+          "path": "prompts/pcs-stage-start-v1.1.md",
+          "sha256": "ee6f2199eebac377067023eb16540a610e6b61da67d9859cbe7a0b0c5a2468a3"
+        },
+        {
+          "path": "prompts/pcs-stage-result-v1.1.md",
+          "sha256": "aa816aed16468915e9f0fd940f75ab0e182385ee4d7f0c14aeb9e9bdc44c95cc"
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "RI1",
+          "class": "REQUIRED",
+          "criterion": "Compare actual whole pages against all nine sections, their hierarchy and primary guest journeys in the accepted prototype. Prioritize a single full match; if unavailable show the closest inspected page, exact gaps and supplemental mechanisms."
+        },
+        {
+          "id": "RI2",
+          "class": "REQUIRED",
+          "criterion": "For shortlisted URLs record date, visible evidence, desktop and mobile view where available, tested interactions or access limits."
+        },
+        {
+          "id": "RI3",
+          "class": "REQUIRED",
+          "criterion": "Explain transferable composition, hierarchy, visual rhythm and interaction patterns with transformation and evidence; keep official brand baseline and identify rejected alternatives."
+        },
+        {
+          "id": "RI4",
+          "class": "REQUIRED",
+          "criterion": "Deliver a sourced comparison, a recommended whole-page reference or transparent best available match, and implications for Art Direction. Keep untested hypotheses open under HYP-01."
+        }
+      ],
+      "deliverable": "One Reference Intelligence dossier and whole-page structure comparison with source evidence",
+      "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+      "alpha_preflight": {
+        "source_texts_loaded": true,
+        "protected_dec_pre_exec": "NOT_CHECKED"
+      },
+      "result": {
+        "version": "0.1",
+        "sha256": "74c006b8d7b43410a0369eb667231d3f4497b03bda40723262a6cf4a93debe83",
+        "criteria": {
+          "RI1": "PASS_INTERNAL_REVIEW",
+          "RI2": "PASS_INTERNAL_REVIEW",
+          "RI3": "PASS_INTERNAL_REVIEW",
+          "RI4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "whole_pages_compared": 4,
+          "source_entries": 10,
+          "visual_reviews": 8,
+          "mobile_width_px": 390,
+          "mobile_visually_reviewed": 3,
+          "full_structural_match": "NOT_FOUND_IN_REVIEWED_SAMPLE",
+          "recommended_reference": "Florida Panthers Suite HQ",
+          "secondary_reference": "Melia Da Nang Digital Guest Directory",
+          "evidence": "Observe first-screen link layout, verify catering navigation and mobile overlay return; limitations recorded.",
+          "reference_depth": "SUFFICIENT_FOR_AUTHOR_REVIEW",
+          "source_capture": "manual_checkpoint_capture"
+        },
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "production_validation": "NOT_STARTED",
+        "author_review": {
+          "stage": "reference_intelligence",
+          "status": "PROCEDURAL_REVIEW_ACCEPTED",
+          "result_version": "0.1",
+          "scope": "Operator confirmed the four recommended reference roles for Art Direction",
+          "operator_wording": "Мне нравится твое предложение",
+          "selection": [
+            {
+              "id": "R1",
+              "name": "Florida Panthers Suite HQ",
+              "role": "Closest whole-page structural analogue; retain the accepted VIP portal structure and guest journeys."
+            },
+            {
+              "id": "R7",
+              "name": "Official VTB Arena website",
+              "role": "Brand baseline for identity, approved type and color, header/footer and event presentation."
+            },
+            {
+              "id": "R2",
+              "name": "Meliá Da Nang Digital Guest Directory",
+              "role": "Quick guest actions and service presentation."
+            },
+            {
+              "id": "R6",
+              "name": "Climate Pledge Arena Get in Touch",
+              "role": "Dedicated form heading and clearly labelled fields."
+            }
+          ],
           "trusted_receipt": null
         }
       }
