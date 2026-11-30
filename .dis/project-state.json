@@ -118,16 +118,12 @@
     }
   },
   "alpha_next_stage_candidate": {
-    "stage": "market_competitive",
+    "stage": "semantic_architecture",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
-    "start_authorization": {
-      "operator_wording": "Разрешаю начать конкурентное исследование v0.1 в режиме Alpha без защищенного контроллера",
-      "kind": "PROCEDURAL_ALPHA",
-      "trusted_receipt": null
-    },
-    "scope": "Competitive and cross-sector research for route A",
+    "status": "PROPOSED",
+    "start_authorization": null,
+    "scope": "Semantic architecture of the complete one-page VIP portal for route A",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
       "discovery_result_version": "0.1",
@@ -137,12 +133,16 @@
       "inherited_decisions": [
         "REF-01",
         "HYP-01"
-      ]
+      ],
+      "competitive_result_version": "0.1",
+      "competitive_result_sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
+      "all_discovery_hypotheses": "OPEN_PENDING_PRODUCTION_TESTS",
+      "ui_kit": "NOT_YET_CREATED"
     },
     "prompt_sources": [
       {
-        "path": "prompts/pcs-competitive-research-v1.1.md",
-        "sha256": "88222cd865a66647780a6341508156c1419d4c667b3ec4bcc28dbb5c0dd0e12d"
+        "path": "prompts/pcs-semantic-architecture-v1.1.md",
+        "sha256": "8034cfa19e98b5c1abd95284af5ca5b45f09e19e10e70e5d4e5b3ab76feaf31a"
       },
       {
         "path": "prompts/pcs-stage-start-v1.1.md",
@@ -155,45 +155,115 @@
     ],
     "acceptance_criteria": [
       {
-        "id": "MC1",
+        "id": "SA1",
         "class": "REQUIRED",
-        "criterion": "Compare like-for-like guest tasks across relevant direct services, substitutes and staff-assisted workflows. Distinguish before-event and in-event service."
+        "criterion": "Map each mandatory brief section, guest need and relevant company fact to page meaning, section purpose, reading order, and user action. Trace material choices to the brief or stage findings."
       },
       {
-        "id": "MC2",
+        "id": "SA2",
         "class": "REQUIRED",
-        "criterion": "For each material observation record its source URL, observation date, observable path or documentation, and any access limits."
+        "criterion": "Specify distinct actions for menu viewing, contacting staff, navigation, and game entry and return. Identify relevant empty, error and success states and prioritize the mobile journey."
       },
       {
-        "id": "MC3",
+        "id": "SA3",
         "class": "REQUIRED",
-        "criterion": "Show which mechanisms can be transferred, the operational conditions they depend on, and the implications for semantic architecture and prototype."
+        "criterion": "Document content dependencies including source of availability and schedule, form recipient and fallback, official link destinations, and game scope. Keep copy proposed and claims pending verification."
       },
       {
-        "id": "MC4",
+        "id": "SA4",
         "class": "REQUIRED",
-        "criterion": "Keep operator-selected production-domain validation and the later reference-stage requirement of structural fit across a whole page. Keep untested claims labelled as hypotheses."
+        "criterion": "Carry forward production-domain hypothesis validation and specify the complete structure and primary guest journey to be used as the main whole-page comparison criterion at Reference Intelligence."
       }
     ],
-    "deliverable": "One sourced comparison and recommendations for semantic architecture",
-    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
-    "alpha_preflight": {
-      "input_texts_loaded": true,
-      "protected_dec_pre_exec": "NOT_CHECKED"
-    },
-    "result": {
-      "version": "0.1",
-      "sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
-      "criteria": {
-        "MC1": "PASS_INTERNAL_REVIEW",
-        "MC2": "PASS_INTERNAL_REVIEW",
-        "MC3": "PASS_INTERNAL_REVIEW",
-        "MC4": "PASS_INTERNAL_REVIEW"
+    "deliverable": "One readable semantic architecture document for the whole page with reading order, section purposes, draft action labels, links between sections and content dependencies",
+    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED"
+  },
+  "alpha_stage_history": [
+    {
+      "stage": "market_competitive",
+      "packet_version": "0.1",
+      "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
+      "status": "PROCEDURAL_REVIEW_ACCEPTED",
+      "start_authorization": {
+        "operator_wording": "Разрешаю начать конкурентное исследование v0.1 в режиме Alpha без защищенного контроллера",
+        "kind": "PROCEDURAL_ALPHA",
+        "trusted_receipt": null
       },
-      "source_docx_binary_sha256": "NOT_CHECKED",
-      "protected_dec_pre_exec": "NOT_CHECKED",
-      "production_validation": "NOT_STARTED",
-      "author_review": null
+      "scope": "Competitive and cross-sector research for route A",
+      "inputs": {
+        "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
+        "discovery_result_version": "0.1",
+        "discovery_result_sha256": "6a76ae311b778fa41fe9142318a7509e4c76a9209afb0239d945f2f0fc563c6a",
+        "brief_version": "0",
+        "brief_binary_sha256": "NOT_CHECKED",
+        "inherited_decisions": [
+          "REF-01",
+          "HYP-01"
+        ]
+      },
+      "prompt_sources": [
+        {
+          "path": "prompts/pcs-competitive-research-v1.1.md",
+          "sha256": "88222cd865a66647780a6341508156c1419d4c667b3ec4bcc28dbb5c0dd0e12d"
+        },
+        {
+          "path": "prompts/pcs-stage-start-v1.1.md",
+          "sha256": "ee6f2199eebac377067023eb16540a610e6b61da67d9859cbe7a0b0c5a2468a3"
+        },
+        {
+          "path": "prompts/pcs-stage-result-v1.1.md",
+          "sha256": "aa816aed16468915e9f0fd940f75ab0e182385ee4d7f0c14aeb9e9bdc44c95cc"
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "MC1",
+          "class": "REQUIRED",
+          "criterion": "Compare like-for-like guest tasks across relevant direct services, substitutes and staff-assisted workflows. Distinguish before-event and in-event service."
+        },
+        {
+          "id": "MC2",
+          "class": "REQUIRED",
+          "criterion": "For each material observation record its source URL, observation date, observable path or documentation, and any access limits."
+        },
+        {
+          "id": "MC3",
+          "class": "REQUIRED",
+          "criterion": "Show which mechanisms can be transferred, the operational conditions they depend on, and the implications for semantic architecture and prototype."
+        },
+        {
+          "id": "MC4",
+          "class": "REQUIRED",
+          "criterion": "Keep operator-selected production-domain validation and the later reference-stage requirement of structural fit across a whole page. Keep untested claims labelled as hypotheses."
+        }
+      ],
+      "deliverable": "One sourced comparison and recommendations for semantic architecture",
+      "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+      "alpha_preflight": {
+        "input_texts_loaded": true,
+        "protected_dec_pre_exec": "NOT_CHECKED"
+      },
+      "result": {
+        "version": "0.1",
+        "sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
+        "criteria": {
+          "MC1": "PASS_INTERNAL_REVIEW",
+          "MC2": "PASS_INTERNAL_REVIEW",
+          "MC3": "PASS_INTERNAL_REVIEW",
+          "MC4": "PASS_INTERNAL_REVIEW"
+        },
+        "source_docx_binary_sha256": "NOT_CHECKED",
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "production_validation": "NOT_STARTED",
+        "author_review": {
+          "status": "PROCEDURAL_REVIEW_ACCEPTED",
+          "stage": "market_competitive",
+          "result_version": "0.1",
+          "scope": "Competitive research report and recommendations for route A",
+          "operator_wording": "принимаем, переходим к следующему этапу",
+          "trusted_receipt": null
+        }
+      }
     }
-  }
+  ]
 }
