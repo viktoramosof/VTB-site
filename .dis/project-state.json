@@ -121,8 +121,12 @@
     "stage": "semantic_architecture",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "operator_wording": "Разрешаю начать семантическую архитектуру v0.1 в режиме Alpha без защищенного контроллера",
+      "kind": "PROCEDURAL_ALPHA",
+      "trusted_receipt": null
+    },
     "scope": "Semantic architecture of the complete one-page VIP portal for route A",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
@@ -176,7 +180,13 @@
       }
     ],
     "deliverable": "One readable semantic architecture document for the whole page with reading order, section purposes, draft action labels, links between sections and content dependencies",
-    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED"
+    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+    "alpha_preflight": {
+      "input_texts_loaded": true,
+      "accepted_report_hashes_verified": true,
+      "stage_prompt_hash_verified": true,
+      "protected_dec_pre_exec": "NOT_CHECKED"
+    }
   },
   "alpha_stage_history": [
     {
