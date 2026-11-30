@@ -123,7 +123,7 @@
     "section_label": "Для юных гостей",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать “Для юных гостей” v0.1 в режиме Alpha без защищенного контроллера",
@@ -301,8 +301,78 @@
     ],
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PENDING",
-    "result": null
+    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
+    "result": {
+      "version": "0.1",
+      "format": "standalone_html",
+      "sha256": "9a050a610fd290675d082797a8f4cc46e5e1848b11b157a72352f46ce74e4344",
+      "artifact": {
+        "filename": "VTB-Arena-VIP-Guest-Game-v0.1.html",
+        "library_file_id": "libfile_fde3_f-4d8aedae01ec819185db3dc3d928aa1e_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "library_version": 1
+      },
+      "criteria": {
+        "GAME1": "PASS_INTERNAL_REVIEW",
+        "GAME2": "PASS_INTERNAL_REVIEW",
+        "GAME3": "PASS_INTERNAL_REVIEW",
+        "GAME4": "PASS_INTERNAL_REVIEW"
+      },
+      "checks": {
+        "browser": "Chrome on Windows",
+        "viewports": [
+          [
+            320,
+            640
+          ],
+          [
+            360,
+            640
+          ],
+          [
+            390,
+            844
+          ],
+          [
+            667,
+            375
+          ],
+          [
+            768,
+            1024
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "visual_review": [
+          [
+            360,
+            640
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "dec_ledger_sha256": "37ccfdfb13298cfb637ffd918788c4712d3b8ffb910ece462e4e66c4d02ecb16",
+        "enforcement": "NOT_ENFORCED",
+        "verified": [
+          "P09 is sixth; accepted sections before and after P09 match baseline",
+          "Both openers use the same overlay",
+          "Touch and keyboard play; correct and incorrect pairs, move and pair counts, completion and replay",
+          "Focus confinement, Escape and close, scroll and opener focus restored",
+          "Mobile navigation protected from overlap; inherited rules for events, services, menu and form retained",
+          "44px game targets; landscape dialog contained; reduced-motion CSS checked",
+          "Services manager context and event tabs still work"
+        ],
+        "asset_note": "Original CSS geometry and platform-standard emoji typography; exact glyph rendering varies by platform.",
+        "inherited_limit": "Page-wide horizontal overflow of 2px at 320px is inherited from the previous review file outside the P09 change.",
+        "production_validation": "NOT_STARTED",
+        "release_and_CMS": "NOT_CHECKED"
+      },
+      "author_review": null
+    }
   },
   "alpha_stage_history": [
     {
