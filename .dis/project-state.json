@@ -123,7 +123,7 @@
     "section_label": "Скоро на арене",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать “Скоро на арене” v0.1 в режиме Alpha без защищенного контроллера",
@@ -313,8 +313,61 @@
     ],
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PENDING",
-    "result": null
+    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
+    "result": {
+      "version": "0.1",
+      "format": "standalone_html_and_review_zip",
+      "sha256": "0d77d236d0680ecc265bc4e3f587d833a928a257d3134e4ecc6003b5838e6934",
+      "archive_sha256": "c27ec6c4713a82635fe5561082518043e28bcc77a3123109d935104d52da5471",
+      "artifact": {
+        "filename": "VTB-Arena-VIP-Events-v0.1.zip",
+        "library_file_id": "libfile_fde3_f-29e35531c95c81918c2b12fd386a5240_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "library_version": 0
+      },
+      "criteria": {
+        "EV1": "PASS_INTERNAL_REVIEW",
+        "EV2": "PASS_INTERNAL_REVIEW",
+        "EV3": "PASS_INTERNAL_REVIEW",
+        "EV4": "PASS_INTERNAL_REVIEW"
+      },
+      "checks": {
+        "official_event_urls": [
+          "https://vtb-arena.com/poster/",
+          "https://vtb-arena.com/poster/mkhk-dinamo-g-moskva-mkhk-irbis-011226/",
+          "https://vtb-arena.com/poster/xxxi-tseremoniya-vrucheniya-natsionalnoy-muzykalnoy-premii-zolotoy-grammofon/",
+          "https://vtb-arena.com/poster/turnir-3kh3-kubok-pervogo-kanala/"
+        ],
+        "source_snapshot_date": "2026-11-30",
+        "events_example_count": 3,
+        "feature_image": "Generated concert illustration from approved Seed UI Kit, visibly labeled",
+        "browser": "Chrome on Windows",
+        "viewports": [
+          [
+            360,
+            640
+          ],
+          [
+            390,
+            844
+          ],
+          [
+            768,
+            1024
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "baseline_hero_and_section_order_verified": true,
+        "keyboard_targets_contrast_empty_image_fallback_and_overlap_verified": true,
+        "qa_filename": "AFISHA-QA-v0.1.md",
+        "dec_ledger_sha256": "88d8b5440b7a2efa1f8597c49cec852d2d650909a5be5009a0d725e4477a7639",
+        "production_feed_and_release_browsers": "NOT_CHECKED",
+        "production_validation": "NOT_STARTED"
+      },
+      "author_review": null
+    }
   },
   "alpha_stage_history": [
     {
