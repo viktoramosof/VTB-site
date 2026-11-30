@@ -123,8 +123,12 @@
     "section_label": "Арена с другой стороны",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "AWAITING_EXPLICIT_START_AUTHORIZATION",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать “Арена с другой стороны” v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "HCA/FA-01 design and interactive preview of P05 additional guest services, integrating the transition from accepted P04 to the P09 game section prototype. No design of adjacent sections, production CMS, booking flow, publication, or full-page FA-02.",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
