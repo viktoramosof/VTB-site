@@ -3,8 +3,8 @@
   "project_repo": "viktoramosof/VTB-site",
   "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
   "active_stage": "bootstrap",
-  "stage_version": "0.1",
-  "stage_status": "IN_PROGRESS",
+  "stage_version": "0.2",
+  "stage_status": "READY_FOR_AUTHOR_REVIEW",
   "route": null,
   "history": [],
   "decisions": [],
@@ -15,15 +15,25 @@
       "id": "B1",
       "class": "REQUIRED",
       "criterion": "Review repository preflight and initial configuration with the operator.",
-      "status": "NOT_CHECKED"
+      "status": "PASS",
+      "evidence": {
+        "path": ".dis/evidence/bootstrap-v0.2.json",
+        "sha256": "3379ad541faea9788059868736f260acef6bd15904c1491b44b259f6a00acf08"
+      }
     }
   ],
   "configuration_candidate": {
-    "version": "0.1",
-    "status": "PROPOSED",
-    "operator_selection": null
+    "version": "0.2",
+    "status": "OPERATOR_SELECTED",
+    "operator_selection": "A",
+    "audit_artifact_sha256": "07af76d614affdc7a916c6e95bc66efd6a03ae5b0eca49d68fede8ff7a23255d"
   },
   "next_stage_start_authorization": null,
   "trusted_author_issuer": "TRUSTED_APPROVAL_NOT_CONNECTED",
-  "native_tool_enforcement": "NOT_ENFORCED"
+  "native_tool_enforcement": "NOT_ENFORCED",
+  "next_stage_candidate": {
+    "stage": "discovery",
+    "packet_version": "0.2",
+    "status": "PROPOSED"
+  }
 }
