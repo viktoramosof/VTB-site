@@ -118,22 +118,18 @@
     }
   },
   "alpha_next_stage_candidate": {
-    "stage": "creative_synthesis",
+    "stage": "hero_visual_concept",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROCEDURAL_REVIEW_ACCEPTED",
-    "start_authorization": {
-      "kind": "PROCEDURAL_ALPHA",
-      "operator_wording": "Разрешаю начать Creative Synthesis v0.1 в режиме Alpha без защищенного контроллера",
-      "trusted_receipt": null
-    },
-    "scope": "Prepare the Creative Synthesis Packet and a proposed production route, with first execution scope limited to the HERO of the full nine-section VIP portal. No visual or production work in this stage.",
+    "status": "AWAITING_EXPLICIT_START_AUTHORIZATION",
+    "start_authorization": null,
+    "scope": "First visual composition of the HERO section (P02; HCA/FA-01 section assembly) of the full VIP portal under route A. P01 header and transition to P03 are context only. Excludes visual assembly of subsequent sections, full-page FA-02, production integration and publication.",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
       "discovery_result_version": "0.1",
       "discovery_result_sha256": "6a76ae311b778fa41fe9142318a7509e4c76a9209afb0239d945f2f0fc563c6a",
       "brief_version": "0",
-      "brief_binary_sha256": "NOT_CHECKED",
+      "brief_binary_sha256": "773c23f3ff67276d894bf4e0a8541b6e1bf82a9ce13ab5bc8201c4347e734295",
       "inherited_decisions": [
         "REF-01",
         "HYP-01"
@@ -193,7 +189,23 @@
         "approval_commit": "918805c965334d2abfbd95ac3f11ea2eca854b80",
         "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
       },
-      "route": "A"
+      "route": "A",
+      "creative_synthesis": {
+        "version": "0.2",
+        "sha256": "d75222e4a6e651eb4f1d8cd0692a1827cd69d860994dd5d3ed169ab3ba2fa7a4",
+        "artifact": {
+          "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.2.md",
+          "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 1
+        },
+        "approval_commit": "d611e6361471ef6115ecc65e1be8311958233fa2",
+        "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+      }
+    },
+    "production_route": {
+      "primary": "R2_VISUAL_TO_CODE",
+      "fallback": "R1_DIRECT_CODE",
+      "selection_basis": "Primary route recommended in the accepted Creative Synthesis; verify feasibility before execution and record any switch."
     },
     "prompt_sources": [
       {
@@ -201,157 +213,74 @@
         "git_blob_sha": "68c34e1d8c6ea12d47e113921e51e37781e8b7f6"
       },
       {
-        "path": "prompts/pcs-stage-result-v1.1.md",
-        "git_blob_sha": "6f961502d21386c1628543b3da0a6b6d885f5573"
-      },
-      {
-        "path": "methodology/dis-master-process-v1.md",
-        "git_blob_sha": "092687e190915bd614b132a99c48c680daed3a98"
-      },
-      {
         "path": "methodology/document-to-execution-contract.md",
         "git_blob_sha": "64c0788ed8c6964b6bac19ff2335ec2c29f87409"
+      },
+      {
+        "path": "methodology/stage-transition-guard.md",
+        "git_blob_sha": "17bc292d75d7a7ca97c54aee45ac9bece1e0337f"
+      },
+      {
+        "path": "prompts/mobile-first-design.md",
+        "git_blob_sha": "c8b440bff314667da3f314ab1baa740e63a97c58"
+      },
+      {
+        "path": "methodology/full-landing-continuity.md",
+        "git_blob_sha": "0500177c99684b2f938527b0238298b237182a05"
       },
       {
         "path": "methodology/production-routing.md",
         "git_blob_sha": "43a299080c9daf7b74a3ca43225869c2a6842e5e"
       },
       {
-        "path": "methodology/stage-transition-guard.md",
-        "git_blob_sha": "17bc292d75d7a7ca97c54aee45ac9bece1e0337f"
+        "path": "methodology/dis-master-process-v1.md",
+        "git_blob_sha": "092687e190915bd614b132a99c48c680daed3a98"
+      },
+      {
+        "path": "methodology/human-guided-creative-frankenstein.md",
+        "git_blob_sha": "1a038e89edf3fb64b2ea87be0c2347e606e52ce0"
+      },
+      {
+        "path": "methodology/ui-kit-gate.md",
+        "git_blob_sha": "90af980bb13c5ba6b3d560c4ccf0125159c8e679"
+      },
+      {
+        "path": "prompts/pcs-stage-result-v1.1.md",
+        "git_blob_sha": "6f961502d21386c1628543b3da0a6b6d885f5573"
       }
     ],
     "acceptance_criteria": [
       {
-        "id": "CS1",
+        "id": "HERO1",
         "class": "REQUIRED",
-        "criterion": "Reopen actual prior source artifacts. Map the inherited requirements to source anchors, status and lock level, implementation and verification. Record conflicts, missing access and blocked decisions explicitly."
+        "criterion": "Demonstrate a coherent brand-linked composition: light header context, dark blue editorial HERO, one representative arena visual, clear Cyrillic H1 and brief copy, and transition to the light event section. Inspect rendered mobile and desktop compositions for hierarchy, photo crop and proprietary continuity without unverified brand claims."
       },
       {
-        "id": "CS2",
+        "id": "HERO2",
         "class": "REQUIRED",
-        "criterion": "Map the selected whole-page structural exemplar and selected supporting references to the accepted nine-section architecture and reusable visual system. Preserve game sixth, both initial guest actions, form and game interactions, and note mobile rules."
+        "criterion": "At 360 × 640, place text and both actions before the photo and keep the main action in the first viewport; inspect at 768 px and 1440 × 900. Verify no clipping or horizontal scroll, visible focus, text contrast and 44 px action targets. Verify fallback with unloaded photo and reduced-motion behavior."
       },
       {
-        "id": "CS3",
+        "id": "HERO3",
         "class": "REQUIRED",
-        "criterion": "Define the first HERO brief and QA at 360 px and desktop, including visual hierarchy, mobile positioning, reserve space for interaction, real text and controls, and continuity with the whole page."
+        "criterion": "In verification HTML use live copy and controls. Verify actions open menu and manager anchors in prototype-equivalent context, and floating game control remains secondary and does not overlap primary actions, respecting safe area and focus return after closing the dialog."
       },
       {
-        "id": "CS4",
+        "id": "HERO4",
         "class": "REQUIRED",
-        "criterion": "Recommend a production route and fallback, with rationale and resource gaps. Keep brand values and imagery rights provisional pending source checks and H1–H8 open for production-domain tests without client signatures."
+        "criterion": "Tie the actual result to approved synthesis requirement IDs, retained Art Direction and accepted Seed UI Kit. Record verified or provisional media, mark temporary visual accurately and capture QA and pending checks. No production claims, source publication or production testing."
       }
     ],
-    "packet_open_items": [
-      "Verify exact source artifacts and any mismatched hashes during preflight",
-      "Official font and color values, logo/media rights and replacement of demo media remain open",
-      "CMS, deployment, and runtime integrations remain open if unsupported by source"
+    "open_items": [
+      "Check availability and rights for real arena media and verified brand assets before production; if unavailable, use only clearly marked illustrative media in preview with a neutral alternative treatment or stop where required by DEC.",
+      "Resolve controller-independent procedural DEC mapping after explicit Alpha start, before any visual or HTML production.",
+      "Full-page FA-02, production browser coverage and validation of H1–H8 remain later work."
     ],
-    "deliverable": "Creative Synthesis Packet with proposed production routing, traceable requirement ledger, and HERO brief and QA plan.",
+    "deliverable": "One proposed HERO composition shown at mobile and desktop sizes, verified responsive HTML preview limited to the HERO and its scenario context, and QA record for author review.",
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "result": {
-      "version": "0.2",
-      "format": "markdown_creative_synthesis_packet",
-      "sha256": "d75222e4a6e651eb4f1d8cd0692a1827cd69d860994dd5d3ed169ab3ba2fa7a4",
-      "artifact": {
-        "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.2.md",
-        "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
-        "library_version": 1
-      },
-      "criteria": {
-        "CS1": "PASS_INTERNAL_REVIEW",
-        "CS2": "PASS_INTERNAL_REVIEW",
-        "CS3": "PASS_INTERNAL_REVIEW",
-        "CS4": "PASS_INTERNAL_REVIEW"
-      },
-      "checks": {
-        "prior_stage_artifact_hashes_verified": 7,
-        "brief_text_loaded": true,
-        "brief_file_version": "0",
-        "brief_binary_sha256": "773c23f3ff67276d894bf4e0a8541b6e1bf82a9ce13ab5bc8201c4347e734295",
-        "section_order_verified_against_html": [
-          "P01",
-          "P02",
-          "P03",
-          "P04",
-          "P05",
-          "P09",
-          "P06",
-          "P07",
-          "P08"
-        ],
-        "traceable_requirements": 13,
-        "actual_hero": "NOT_STARTED",
-        "production_validation": "NOT_STARTED",
-        "brief_verification": "Local DOCX binary hashed; text and byte length match both attached versions."
-      },
-      "proposed_production_route": {
-        "primary": "R2_VISUAL_TO_CODE",
-        "fallback": "R1_DIRECT_CODE"
-      },
-      "protected_dec_pre_exec": "NOT_CHECKED",
-      "procedural_dec_pre_exec": "PENDING_FOR_HERO",
-      "blockers": [],
-      "author_review": {
-        "stage": "creative_synthesis",
-        "status": "PROCEDURAL_REVIEW_ACCEPTED",
-        "result_version": "0.2",
-        "scope": "Creative Synthesis Packet v0.2 including the HERO brief, proposed production route and QA criteria",
-        "operator_wording": "Принимаю Creative Synthesis v0.2",
-        "trusted_receipt": null
-      }
-    },
-    "previous_results": [
-      {
-        "version": "0.1",
-        "format": "markdown_creative_synthesis_packet",
-        "sha256": "c4cb59ef44747c7dbef2da44d8ffc0699d45efc2d2805ade1424d89a049f7dc4",
-        "artifact": {
-          "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.1.md",
-          "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
-          "library_version": 0
-        },
-        "criteria": {
-          "CS1": "PARTIAL_ORIGINAL_BRIEF_BINARY_NOT_VERIFIED",
-          "CS2": "PASS_INTERNAL_REVIEW",
-          "CS3": "PASS_INTERNAL_REVIEW",
-          "CS4": "PASS_INTERNAL_REVIEW"
-        },
-        "checks": {
-          "prior_stage_artifact_hashes_verified": 7,
-          "brief_text_loaded": true,
-          "brief_file_version": "0",
-          "brief_binary_sha256": "NOT_CHECKED",
-          "section_order_verified_against_html": [
-            "P01",
-            "P02",
-            "P03",
-            "P04",
-            "P05",
-            "P09",
-            "P06",
-            "P07",
-            "P08"
-          ],
-          "traceable_requirements": 13,
-          "actual_hero": "NOT_STARTED",
-          "production_validation": "NOT_STARTED"
-        },
-        "proposed_production_route": {
-          "primary": "R2_VISUAL_TO_CODE",
-          "fallback": "R1_DIRECT_CODE"
-        },
-        "protected_dec_pre_exec": "NOT_CHECKED",
-        "procedural_dec_pre_exec": "STOP_DEC_001",
-        "blockers": [
-          "Original brief DOCX bytes could not be retrieved to calculate SHA-256; read complete extracted text and verified original file ID and version."
-        ],
-        "author_review": null,
-        "review_state": "SUPERSEDED"
-      }
-    ]
+    "procedural_dec_pre_exec": "PENDING",
+    "result": null
   },
   "alpha_stage_history": [
     {
@@ -1249,6 +1178,242 @@
           "production_validation": "NOT_STARTED",
           "author_review": null,
           "revision_note": "Richer event, set, service, navigation, form and game components within selected Art Direction.",
+          "review_state": "SUPERSEDED"
+        }
+      ]
+    },
+    {
+      "stage": "creative_synthesis",
+      "packet_version": "0.1",
+      "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
+      "status": "PROCEDURAL_REVIEW_ACCEPTED",
+      "start_authorization": {
+        "kind": "PROCEDURAL_ALPHA",
+        "operator_wording": "Разрешаю начать Creative Synthesis v0.1 в режиме Alpha без защищенного контроллера",
+        "trusted_receipt": null
+      },
+      "scope": "Prepare the Creative Synthesis Packet and a proposed production route, with first execution scope limited to the HERO of the full nine-section VIP portal. No visual or production work in this stage.",
+      "inputs": {
+        "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
+        "discovery_result_version": "0.1",
+        "discovery_result_sha256": "6a76ae311b778fa41fe9142318a7509e4c76a9209afb0239d945f2f0fc563c6a",
+        "brief_version": "0",
+        "brief_binary_sha256": "NOT_CHECKED",
+        "inherited_decisions": [
+          "REF-01",
+          "HYP-01"
+        ],
+        "competitive_result_version": "0.1",
+        "competitive_result_sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
+        "all_discovery_hypotheses": "OPEN_PENDING_PRODUCTION_TESTS",
+        "semantic_result_version": "0.3",
+        "semantic_result_sha256": "3e2a1ca7b9fb4699aa2246475c06e017488f6ccc68dbd2fcb89bd4fff56246dd",
+        "section_order": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P09",
+          "P06",
+          "P07",
+          "P08"
+        ],
+        "prototype_result_version": "0.1",
+        "prototype_result_sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c",
+        "reference_result_version": "0.1",
+        "reference_result_sha256": "74c006b8d7b43410a0369eb667231d3f4497b03bda40723262a6cf4a93debe83",
+        "operator_reference_selection": [
+          {
+            "id": "R1",
+            "name": "Florida Panthers Suite HQ",
+            "role": "Closest whole-page structural analogue; retain the accepted VIP portal structure and guest journeys."
+          },
+          {
+            "id": "R7",
+            "name": "Official VTB Arena website",
+            "role": "Brand baseline for identity, approved type and color, header/footer and event presentation."
+          },
+          {
+            "id": "R2",
+            "name": "Meliá Da Nang Digital Guest Directory",
+            "role": "Quick guest actions and service presentation."
+          },
+          {
+            "id": "R6",
+            "name": "Climate Pledge Arena Get in Touch",
+            "role": "Dedicated form heading and clearly labelled fields."
+          }
+        ],
+        "art_direction_result_version": "0.1",
+        "art_direction_result_sha256": "7267d45274275d99fd566bf391d21094ee2c66644f7a2215adb2e10eca62b5e4",
+        "operator_art_direction": {
+          "id": "arena_guest_portal",
+          "label": "Портал гостя арены"
+        },
+        "brand_tokens_and_asset_rights": "PENDING_SOURCE_VERIFICATION",
+        "seed_ui_kit": {
+          "version": "0.3",
+          "sha256": "e9c86bee6b29c5325aa9557ba55b0bd4ce440108a1c362f89b66e69bea52528d",
+          "approval_commit": "918805c965334d2abfbd95ac3f11ea2eca854b80",
+          "acceptance": "PROCEDURAL_REVIEW_ACCEPTED"
+        },
+        "route": "A"
+      },
+      "prompt_sources": [
+        {
+          "path": "prompts/pcs-stage-start-v1.1.md",
+          "git_blob_sha": "68c34e1d8c6ea12d47e113921e51e37781e8b7f6"
+        },
+        {
+          "path": "prompts/pcs-stage-result-v1.1.md",
+          "git_blob_sha": "6f961502d21386c1628543b3da0a6b6d885f5573"
+        },
+        {
+          "path": "methodology/dis-master-process-v1.md",
+          "git_blob_sha": "092687e190915bd614b132a99c48c680daed3a98"
+        },
+        {
+          "path": "methodology/document-to-execution-contract.md",
+          "git_blob_sha": "64c0788ed8c6964b6bac19ff2335ec2c29f87409"
+        },
+        {
+          "path": "methodology/production-routing.md",
+          "git_blob_sha": "43a299080c9daf7b74a3ca43225869c2a6842e5e"
+        },
+        {
+          "path": "methodology/stage-transition-guard.md",
+          "git_blob_sha": "17bc292d75d7a7ca97c54aee45ac9bece1e0337f"
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "CS1",
+          "class": "REQUIRED",
+          "criterion": "Reopen actual prior source artifacts. Map the inherited requirements to source anchors, status and lock level, implementation and verification. Record conflicts, missing access and blocked decisions explicitly."
+        },
+        {
+          "id": "CS2",
+          "class": "REQUIRED",
+          "criterion": "Map the selected whole-page structural exemplar and selected supporting references to the accepted nine-section architecture and reusable visual system. Preserve game sixth, both initial guest actions, form and game interactions, and note mobile rules."
+        },
+        {
+          "id": "CS3",
+          "class": "REQUIRED",
+          "criterion": "Define the first HERO brief and QA at 360 px and desktop, including visual hierarchy, mobile positioning, reserve space for interaction, real text and controls, and continuity with the whole page."
+        },
+        {
+          "id": "CS4",
+          "class": "REQUIRED",
+          "criterion": "Recommend a production route and fallback, with rationale and resource gaps. Keep brand values and imagery rights provisional pending source checks and H1–H8 open for production-domain tests without client signatures."
+        }
+      ],
+      "packet_open_items": [
+        "Verify exact source artifacts and any mismatched hashes during preflight",
+        "Official font and color values, logo/media rights and replacement of demo media remain open",
+        "CMS, deployment, and runtime integrations remain open if unsupported by source"
+      ],
+      "deliverable": "Creative Synthesis Packet with proposed production routing, traceable requirement ledger, and HERO brief and QA plan.",
+      "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+      "native_tool_enforcement": "NOT_ENFORCED",
+      "result": {
+        "version": "0.2",
+        "format": "markdown_creative_synthesis_packet",
+        "sha256": "d75222e4a6e651eb4f1d8cd0692a1827cd69d860994dd5d3ed169ab3ba2fa7a4",
+        "artifact": {
+          "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.2.md",
+          "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 1
+        },
+        "criteria": {
+          "CS1": "PASS_INTERNAL_REVIEW",
+          "CS2": "PASS_INTERNAL_REVIEW",
+          "CS3": "PASS_INTERNAL_REVIEW",
+          "CS4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "prior_stage_artifact_hashes_verified": 7,
+          "brief_text_loaded": true,
+          "brief_file_version": "0",
+          "brief_binary_sha256": "773c23f3ff67276d894bf4e0a8541b6e1bf82a9ce13ab5bc8201c4347e734295",
+          "section_order_verified_against_html": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P09",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "traceable_requirements": 13,
+          "actual_hero": "NOT_STARTED",
+          "production_validation": "NOT_STARTED",
+          "brief_verification": "Local DOCX binary hashed; text and byte length match both attached versions."
+        },
+        "proposed_production_route": {
+          "primary": "R2_VISUAL_TO_CODE",
+          "fallback": "R1_DIRECT_CODE"
+        },
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "procedural_dec_pre_exec": "PENDING_FOR_HERO",
+        "blockers": [],
+        "author_review": {
+          "stage": "creative_synthesis",
+          "status": "PROCEDURAL_REVIEW_ACCEPTED",
+          "result_version": "0.2",
+          "scope": "Creative Synthesis Packet v0.2 including the HERO brief, proposed production route and QA criteria",
+          "operator_wording": "Принимаю Creative Synthesis v0.2",
+          "trusted_receipt": null
+        }
+      },
+      "previous_results": [
+        {
+          "version": "0.1",
+          "format": "markdown_creative_synthesis_packet",
+          "sha256": "c4cb59ef44747c7dbef2da44d8ffc0699d45efc2d2805ade1424d89a049f7dc4",
+          "artifact": {
+            "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.1.md",
+            "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          },
+          "criteria": {
+            "CS1": "PARTIAL_ORIGINAL_BRIEF_BINARY_NOT_VERIFIED",
+            "CS2": "PASS_INTERNAL_REVIEW",
+            "CS3": "PASS_INTERNAL_REVIEW",
+            "CS4": "PASS_INTERNAL_REVIEW"
+          },
+          "checks": {
+            "prior_stage_artifact_hashes_verified": 7,
+            "brief_text_loaded": true,
+            "brief_file_version": "0",
+            "brief_binary_sha256": "NOT_CHECKED",
+            "section_order_verified_against_html": [
+              "P01",
+              "P02",
+              "P03",
+              "P04",
+              "P05",
+              "P09",
+              "P06",
+              "P07",
+              "P08"
+            ],
+            "traceable_requirements": 13,
+            "actual_hero": "NOT_STARTED",
+            "production_validation": "NOT_STARTED"
+          },
+          "proposed_production_route": {
+            "primary": "R2_VISUAL_TO_CODE",
+            "fallback": "R1_DIRECT_CODE"
+          },
+          "protected_dec_pre_exec": "NOT_CHECKED",
+          "procedural_dec_pre_exec": "STOP_DEC_001",
+          "blockers": [
+            "Original brief DOCX bytes could not be retrieved to calculate SHA-256; read complete extracted text and verified original file ID and version."
+          ],
+          "author_review": null,
           "review_state": "SUPERSEDED"
         }
       ]
