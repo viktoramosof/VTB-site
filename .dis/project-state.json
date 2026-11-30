@@ -121,7 +121,7 @@
     "stage": "hero_visual_concept",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать HERO v0.1 в режиме Alpha без защищенного контроллера",
@@ -283,8 +283,55 @@
     "deliverable": "One proposed HERO composition shown at mobile and desktop sizes, verified responsive HTML preview limited to the HERO and its scenario context, and QA record for author review.",
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
-    "procedural_dec_pre_exec": "PENDING",
-    "result": null
+    "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
+    "result": {
+      "version": "0.1",
+      "format": "standalone_html_and_review_zip",
+      "sha256": "3d623de315935b773a53ee944f8ccc19d515499c0def1935e4b7f91ab40b522a",
+      "archive_sha256": "b95d12fd340e7d654776d3c8e6b367e33a270cc8ef02c397b84bcf382ba9ced2",
+      "artifact": {
+        "filename": "VTB-Arena-VIP-HERO-v0.1.zip",
+        "library_file_id": "libfile_fde3_f-8178dbeb61708191865cedbcf9c9c7a8_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "library_version": 0
+      },
+      "criteria": {
+        "HERO1": "PASS_INTERNAL_REVIEW",
+        "HERO2": "PASS_INTERNAL_REVIEW",
+        "HERO3": "PASS_INTERNAL_REVIEW",
+        "HERO4": "PASS_INTERNAL_REVIEW"
+      },
+      "checks": {
+        "browser": "Chrome 158.0.8127.37 Windows",
+        "viewports": [
+          [
+            360,
+            640
+          ],
+          [
+            768,
+            1024
+          ],
+          [
+            1440,
+            900
+          ]
+        ],
+        "mobile_primary_bottom_px": 320,
+        "mobile_photo_top_px": 412,
+        "minimum_sampled_hero_text_contrast": 11.61,
+        "secondary_boundary_contrast": 4.93,
+        "contrast_focus_targets_and_reduced_motion_verified": true,
+        "anchors_dialog_context_states_and_offline_preview_verified": true,
+        "photography": "AI-generated illustrative arena interior, labelled in preview; venue identity and media rights not claimed",
+        "brand_assets": "Provisional wordmark and working Seed UI Kit tokens; release asset verification pending",
+        "cms_and_release_browser_matrix": "NOT_CHECKED",
+        "dec_ledger_sha256": "59a77525dc889656513b8f425dcdc90dbe70f7b6076e10f7b31310f69ec5a174",
+        "qa_filename": "HERO-QA-v0.1.md",
+        "production_validation": "NOT_STARTED"
+      },
+      "production_route": "R2_VISUAL_TO_CODE",
+      "author_review": null
+    }
   },
   "alpha_stage_history": [
     {
