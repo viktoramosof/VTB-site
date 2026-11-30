@@ -325,12 +325,12 @@
     "native_tool_enforcement": "NOT_ENFORCED",
     "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
     "result": {
-      "version": "0.2",
+      "version": "0.3",
       "format": "standalone_html",
-      "sha256": "427463d21a9ba66e5b75b63512081c26a34a98b636d3f70a6c45c6b17585f9fd",
+      "sha256": "9e3082ea7fadc877d6aa1333f0c38e925ef0ba8c242d956bb0ab60499560d1da",
       "artifact": {
-        "filename": "VTB-Arena-VIP-Manager-Contact-v0.2.html",
-        "library_file_id": "libfile_fde3_f-d7d3da1587188191ab51e792aae3b0c4_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "filename": "VTB-Arena-VIP-Manager-Contact-v0.3.html",
+        "library_file_id": "libfile_fde3_f-3586e2448d288191afceec132650c126_7a21fd50f6dc8191aa3f6d708d6e2749",
         "library_version": 0
       },
       "criteria": {
@@ -377,7 +377,7 @@
             900
           ]
         ],
-        "dec_ledger_sha256": "e9f98d3f5ebd81881c69d32ce1d42b0d2abe02f8886505dc5c3daf509d43f38d",
+        "dec_ledger_sha256": "0733e2e41644d756a6b4fd1214162f500a6e58bcfe617c5c1a2777bcb28778f2",
         "enforcement": "NOT_ENFORCED",
         "verified": [
           "P07 eighth; prior sections and footer markup match reviewed baseline",
@@ -386,7 +386,7 @@
           "Touch, keyboard, 44px targets and no floating game overlap",
           "No endpoint or storage; external return state excludes form data",
           "Game and events navigation preserved",
-          "New image decodes; actual desktop and mobile treatment inspected; DOM and runtime remain identical to v0.1"
+          "Three native topic options; click/tap and arrow-key operation, visible focus, contextual selection and resetting checked, 44 px targets. Immersive scene and approved surrounding sections preserved."
         ],
         "simulation": "Append ?form=error before the hash to simulate the first valid submission failing. Subsequent attempt resolves successfully in local preview.",
         "asset_note": "Generated concierge concept photograph with a fictional person. Production approval of media remains open.",
@@ -394,7 +394,7 @@
         "release_and_CMS": "NOT_CHECKED"
       },
       "author_review": null,
-      "revision_scope": "P07 visual design only. Full-width concierge photo and dark embedded form, stacked on mobile. Body and interactive scripts byte-identical to v0.1."
+      "revision_scope": "P07 form only. Replace native select with three visible native radio options. Restyle the message field as a note. Continue using existing preview request behavior."
     },
     "result_history": [
       {
@@ -466,6 +466,78 @@
           "release_and_CMS": "NOT_CHECKED"
         },
         "author_review": null
+      },
+      {
+        "version": "0.2",
+        "format": "standalone_html",
+        "sha256": "427463d21a9ba66e5b75b63512081c26a34a98b636d3f70a6c45c6b17585f9fd",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Manager-Contact-v0.2.html",
+          "library_file_id": "libfile_fde3_f-d7d3da1587188191ab51e792aae3b0c4_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "FORM1": "PASS_INTERNAL_REVIEW",
+          "FORM2": "PASS_INTERNAL_REVIEW",
+          "FORM3": "PASS_INTERNAL_REVIEW",
+          "FORM4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              320,
+              640
+            ],
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              667,
+              375
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "visual_review": [
+            [
+              360,
+              640
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "dec_ledger_sha256": "e9f98d3f5ebd81881c69d32ce1d42b0d2abe02f8886505dc5c3daf509d43f38d",
+          "enforcement": "NOT_ENFORCED",
+          "verified": [
+            "P07 eighth; prior sections and footer markup match reviewed baseline",
+            "Both general and all four contextual paths retain focus and correct topic; an authored draft is preserved",
+            "Visible labels and targeted validation, pending and one-shot failure, retry and simulated success",
+            "Touch, keyboard, 44px targets and no floating game overlap",
+            "No endpoint or storage; external return state excludes form data",
+            "Game and events navigation preserved",
+            "New image decodes; actual desktop and mobile treatment inspected; DOM and runtime remain identical to v0.1"
+          ],
+          "simulation": "Append ?form=error before the hash to simulate the first valid submission failing. Subsequent attempt resolves successfully in local preview.",
+          "asset_note": "Generated concierge concept photograph with a fictional person. Production approval of media remains open.",
+          "production_validation": "NOT_STARTED",
+          "release_and_CMS": "NOT_CHECKED"
+        },
+        "author_review": null,
+        "revision_scope": "P07 visual design only. Full-width concierge photo and dark embedded form, stacked on mobile. Body and interactive scripts byte-identical to v0.1."
       }
     ]
   },
