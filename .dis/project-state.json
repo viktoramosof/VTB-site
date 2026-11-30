@@ -313,12 +313,12 @@
     "native_tool_enforcement": "NOT_ENFORCED",
     "procedural_dec_pre_exec": "PASS_PROCEDURAL_ALPHA",
     "result": {
-      "version": "0.1",
+      "version": "0.2",
       "format": "standalone_html",
-      "sha256": "2ce8c7b412c7718213de1cbd32b6392844fe95d6fe5a3beaa00e55971acc64fe",
+      "sha256": "b13b84e4a3ad40ea80b31193549adae5ebb33cafd94ed6709b221f56a29a3413",
       "artifact": {
-        "filename": "VTB-Arena-VIP-Visitor-Information-v0.1.html",
-        "library_file_id": "libfile_fde3_f-8a81a7d7fd9c81918df212baea2d0d51_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "filename": "VTB-Arena-VIP-Visitor-Information-v0.2.html",
+        "library_file_id": "libfile_fde3_f-14dfe7ae2c5c81918d8ec8ac7a914044_7a21fd50f6dc8191aa3f6d708d6e2749",
         "library_version": 0
       },
       "criteria": {
@@ -365,7 +365,7 @@
             900
           ]
         ],
-        "dec_ledger_sha256": "d1a352560b6689ee6f145b6190b3fa11f74218e8c8eeda81b6ad7bd1ac7ceda6",
+        "dec_ledger_sha256": "8b9e1613ad556c6a0ec2dbf328deda9950000cb2c55afcb9fd8465b835947e25",
         "enforcement": "NOT_ENFORCED",
         "verified_sources": [
           {
@@ -388,14 +388,103 @@
           "Keyboard focus, 44px targets, touch and reduced motion",
           "No floating game control overlap",
           "Previous and downstream HTML and scripts match baseline outside P06",
-          "Game and service inquiry still work"
+          "Game and service inquiry still work",
+          "Photo decodes and adjusted hierarchy renders at all review widths"
         ],
         "inherited_limit": "Page-wide 2px horizontal overflow at 320px remained outside P06.",
         "production_validation": "NOT_STARTED",
-        "release_and_CMS": "NOT_CHECKED"
+        "release_and_CMS": "NOT_CHECKED",
+        "asset_note": "Generated architectural concept illustration, not a documentary VIP entrance image. Actual wayfinding map is on the linked official page. Production asset review pending."
       },
-      "author_review": null
-    }
+      "author_review": null,
+      "revision_scope": "P06 only. Photographic VIP entry tile and two supporting wayfinding tiles in a 2+1 desktop composition; stacked on mobile. Three original official destinations preserved."
+    },
+    "result_history": [
+      {
+        "version": "0.1",
+        "format": "standalone_html",
+        "sha256": "2ce8c7b412c7718213de1cbd32b6392844fe95d6fe5a3beaa00e55971acc64fe",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Visitor-Information-v0.1.html",
+          "library_file_id": "libfile_fde3_f-8a81a7d7fd9c81918df212baea2d0d51_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "INFO1": "PASS_INTERNAL_REVIEW",
+          "INFO2": "PASS_INTERNAL_REVIEW",
+          "INFO3": "PASS_INTERNAL_REVIEW",
+          "INFO4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              320,
+              640
+            ],
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              667,
+              375
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "visual_review": [
+            [
+              360,
+              640
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "dec_ledger_sha256": "d1a352560b6689ee6f145b6190b3fa11f74218e8c8eeda81b6ad7bd1ac7ceda6",
+          "enforcement": "NOT_ENFORCED",
+          "verified_sources": [
+            {
+              "url": "https://vtb-arena.com/visitors/vip/",
+              "section": "Схема расположения входа ВИП"
+            },
+            {
+              "url": "https://vtb-arena.com/about/parking/",
+              "section": "График работы парковки and parking rules"
+            },
+            {
+              "url": "https://vtb-arena.com/faq/",
+              "section": "Проход по билетам",
+              "limitation": "FAQ URL opens; no section-level URL verified."
+            }
+          ],
+          "verified": [
+            "P06 seventh, between P09 and P07",
+            "Three distinct accessible links, official destinations content checked separately and actual destination wiring tested",
+            "Keyboard focus, 44px targets, touch and reduced motion",
+            "No floating game control overlap",
+            "Previous and downstream HTML and scripts match baseline outside P06",
+            "Game and service inquiry still work"
+          ],
+          "inherited_limit": "Page-wide 2px horizontal overflow at 320px remained outside P06.",
+          "production_validation": "NOT_STARTED",
+          "release_and_CMS": "NOT_CHECKED"
+        },
+        "author_review": null
+      }
+    ]
   },
   "alpha_stage_history": [
     {
