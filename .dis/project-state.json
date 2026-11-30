@@ -122,8 +122,13 @@
     "section_label": "Плавные переходы по всей странице",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Плавные переходы по всей странице” v0.1 в режиме Alpha без защищенного контроллера",
+      "authorization_context": "Direct response specifying scope, version and mode to the requested Stage Start Authorization.",
+      "trusted_receipt": null
+    },
     "scope": "Page-wide visual continuity pass on the accepted integrated HERO v0.6 artifact. Unify the background, vertical spacing and visual joins across P01–P08 and P09 in their accepted order, including the existing header and footer where they meet the page. Preserve section content, photography, primary composition and interactive journeys. Formal acceptance of footer content and full-page review remain separate.",
     "inputs": {
       "route": "A",
