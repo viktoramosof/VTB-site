@@ -338,12 +338,12 @@
     "native_tool_enforcement": "NOT_ENFORCED",
     "procedural_dec_pre_exec": "PENDING",
     "result": {
-      "version": "0.1",
+      "version": "0.2",
       "format": "standalone_html",
-      "sha256": "ca5dee74df95b5b2cafcd70daa0683c5e4fdc91ed0909a28d5f461da01de3d7a",
+      "sha256": "2add7c3b8a023ae2d037546657868c11a5626271f04c1dfb1fe6b24bafecc082",
       "artifact": {
-        "filename": "VTB-Arena-VIP-Guest-Services-v0.1.html",
-        "library_file_id": "libfile_fde3_f-96001e87ad5081919343a72091c54b2f_7a21fd50f6dc8191aa3f6d708d6e2749",
+        "filename": "VTB-Arena-VIP-Guest-Services-Door-Cards-v0.2.html",
+        "library_file_id": "libfile_fde3_f-c5874279997c8191a2077279efbf997c_7a21fd50f6dc8191aa3f6d708d6e2749",
         "library_version": 0
       },
       "criteria": {
@@ -352,11 +352,30 @@
         "SVC3": "PASS_INTERNAL_REVIEW",
         "SVC4": "PASS_INTERNAL_REVIEW"
       },
+      "revision_scope": "P05 only. Operator requested three individual door cards instead of a single large image. The concierge appears at the service door. Previous visual options retained.",
+      "alternatives": [
+        {
+          "label": "Photographic wall directory",
+          "version": "0.2",
+          "status": "EXPLORATION_RETAINED",
+          "sha256": "d89640f9840ec86e034c97e5df384e4f119756ae147d4323f6dd646a41970e9d",
+          "artifact": {
+            "filename": "VTB-Arena-VIP-Guest-Services-Directory-v0.2.html",
+            "library_file_id": "libfile_fde3_f-87bff33a53308191ae040f6c54986f60_7a21fd50f6dc8191aa3f6d708d6e2749",
+            "library_version": 0
+          }
+        }
+      ],
       "checks": {
         "alpha_dec": "PASS_PROCEDURAL_ALPHA",
-        "dec_ledger_sha256": "e1d315cd561f1f3ad4cf30b72da02f17ba54922936a0b26980d216510c8c6440",
+        "enforcement": "NOT_ENFORCED",
+        "prerevision_dec_ledger_sha256": "15071db2d389db4024e9bdc002439ad7869d40a35ee5374e8045af9f55f7ec9e",
         "browser": "Chrome on Windows",
         "viewports": [
+          [
+            320,
+            640
+          ],
           [
             360,
             640
@@ -364,6 +383,14 @@
           [
             390,
             844
+          ],
+          [
+            699,
+            900
+          ],
+          [
+            700,
+            900
           ],
           [
             768,
@@ -384,25 +411,87 @@
             900
           ]
         ],
-        "verified_source_urls": [
+        "inherited_limit": "At 320 px the full page retains the previous revision's 2 px horizontal overflow outside P05.",
+        "verified_reference_urls": [
           "https://vtb-arena.com/visitors/platinum/",
           "https://vtb-arena.com/visitors/excursions/"
         ],
-        "offer_status": "Restaurant and excursions verified as arena offerings; VIP eligibility, availability and prices are open. Lodge support routed to manager for confirmation.",
         "manager_context": "services / Сервис в ложе",
-        "prior_sections": "P01–P04 markup preserved. P09–P08 markup and inherited scripts preserved. Order verified, P09 remains sixth. Calendar, game, existing menu and general enquiry checked.",
-        "imagery": "Generated concept illustration with embedded WebP. No on-page technical caption. Use on production subject to asset review.",
-        "checks_passed": [
-          "No horizontal overflow or console errors",
-          "Keyboard focus and touch targets at least 44 px",
-          "Official destination wiring",
-          "Image fallback"
-        ],
+        "other_checks": "Three distinct media positions, full-card link targets, 44px targets, visible focus, keyboard activation, imagery fallback, preserved markup before and after P05, nine-section order, calendar, game, no page errors.",
+        "imagery": "Single generated concept source shown as three individually framed CSS crops. No visible media annotations. Production asset review pending.",
         "production_validation": "NOT_STARTED",
         "release_and_CMS": "NOT_CHECKED"
       },
       "author_review": null
-    }
+    },
+    "result_history": [
+      {
+        "version": "0.1",
+        "format": "standalone_html",
+        "sha256": "ca5dee74df95b5b2cafcd70daa0683c5e4fdc91ed0909a28d5f461da01de3d7a",
+        "artifact": {
+          "filename": "VTB-Arena-VIP-Guest-Services-v0.1.html",
+          "library_file_id": "libfile_fde3_f-96001e87ad5081919343a72091c54b2f_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "SVC1": "PASS_INTERNAL_REVIEW",
+          "SVC2": "PASS_INTERNAL_REVIEW",
+          "SVC3": "PASS_INTERNAL_REVIEW",
+          "SVC4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "alpha_dec": "PASS_PROCEDURAL_ALPHA",
+          "dec_ledger_sha256": "e1d315cd561f1f3ad4cf30b72da02f17ba54922936a0b26980d216510c8c6440",
+          "browser": "Chrome on Windows",
+          "viewports": [
+            [
+              360,
+              640
+            ],
+            [
+              390,
+              844
+            ],
+            [
+              768,
+              1024
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "visual_review": [
+            [
+              360,
+              640
+            ],
+            [
+              1440,
+              900
+            ]
+          ],
+          "verified_source_urls": [
+            "https://vtb-arena.com/visitors/platinum/",
+            "https://vtb-arena.com/visitors/excursions/"
+          ],
+          "offer_status": "Restaurant and excursions verified as arena offerings; VIP eligibility, availability and prices are open. Lodge support routed to manager for confirmation.",
+          "manager_context": "services / Сервис в ложе",
+          "prior_sections": "P01–P04 markup preserved. P09–P08 markup and inherited scripts preserved. Order verified, P09 remains sixth. Calendar, game, existing menu and general enquiry checked.",
+          "imagery": "Generated concept illustration with embedded WebP. No on-page technical caption. Use on production subject to asset review.",
+          "checks_passed": [
+            "No horizontal overflow or console errors",
+            "Keyboard focus and touch targets at least 44 px",
+            "Official destination wiring",
+            "Image fallback"
+          ],
+          "production_validation": "NOT_STARTED",
+          "release_and_CMS": "NOT_CHECKED"
+        },
+        "author_review": null
+      }
+    ]
   },
   "alpha_stage_history": [
     {
