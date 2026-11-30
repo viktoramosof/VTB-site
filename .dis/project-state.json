@@ -122,7 +122,7 @@
     "section_label": "Финальная проверка страницы",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать финальную проверку страницы v0.1 в режиме Alpha без защищенного контроллера",
@@ -448,7 +448,16 @@
         "Autonomous final HTML",
         "Brief implementation handoff based on verified findings"
       ],
-      "author_review": null
+      "author_review": {
+        "stage": "full_page_review",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.1",
+        "artifact_sha256": "b86c5da078c8d9a772d786e4571fc3d523f3c2e52491d0e198041591a6323b0f",
+        "approved_page_sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
+        "scope": "Final integrated VIP portal design concept reviewed in Full-Page Review v0.1, with separate footer design waived. Delivery scope is the same standalone HTML and a brief implementation handoff.",
+        "operator_wording": "принимаю финальную концепцию v0.1",
+        "trusted_receipt": null
+      }
     }
   },
   "alpha_stage_history": [
