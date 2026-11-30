@@ -121,7 +121,7 @@
     "stage": "semantic_architecture",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "IN_PROGRESS",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "operator_wording": "Разрешаю начать семантическую архитектуру v0.1 в режиме Alpha без защищенного контроллера",
       "kind": "PROCEDURAL_ALPHA",
@@ -186,6 +186,20 @@
       "accepted_report_hashes_verified": true,
       "stage_prompt_hash_verified": true,
       "protected_dec_pre_exec": "NOT_CHECKED"
+    },
+    "result": {
+      "version": "0.1",
+      "sha256": "eb8529aa7a2d70c021feff4e9d6c840eca24ef5eeb25dd887a44f0fb8520e88c",
+      "criteria": {
+        "SA1": "PASS_INTERNAL_REVIEW",
+        "SA2": "PASS_INTERNAL_REVIEW",
+        "SA3": "PASS_INTERNAL_REVIEW",
+        "SA4": "PASS_INTERNAL_REVIEW"
+      },
+      "source_docx_binary_sha256": "NOT_CHECKED",
+      "protected_dec_pre_exec": "NOT_CHECKED",
+      "production_validation": "NOT_STARTED",
+      "author_review": null
     }
   },
   "alpha_stage_history": [
