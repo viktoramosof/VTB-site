@@ -122,8 +122,12 @@
     "section_label": "Финальная проверка страницы",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать финальную проверку страницы v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "Full-Page Review of the integrated portal design. Review the nine existing positions using accepted visual-continuity v0.1. Separate footer design is excluded by operator. Retain the existing minimal footer with official-site and return-to-top links and check them as part of the integrated page. Any material design change requires a separately scoped iteration.",
     "inputs": {
       "route": "A",
