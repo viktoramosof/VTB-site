@@ -122,7 +122,7 @@
     "section_label": "Плавные переходы по всей странице",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Плавные переходы по всей странице” v0.1 в режиме Alpha без защищенного контроллера",
@@ -420,7 +420,15 @@
         "production_validation": "NOT_STARTED",
         "release_and_CMS": "NOT_CHECKED"
       },
-      "author_review": null
+      "author_review": {
+        "stage": "full_page_visual_continuity",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.1",
+        "artifact_sha256": "3365078521458dd0fbde8d95a420fa86e7ad4d8ed3ff1649581cc78553b799b9",
+        "scope": "Integrated page visual continuity, backgrounds, spacing and joins at all nine positions.",
+        "operator_wording": "Принимаю “Плавные переходы по всей странице” v0.1",
+        "trusted_receipt": null
+      }
     }
   },
   "alpha_stage_history": [
