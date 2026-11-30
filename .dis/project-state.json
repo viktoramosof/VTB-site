@@ -121,8 +121,12 @@
     "stage": "market_competitive",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "operator_wording": "Разрешаю начать конкурентное исследование v0.1 в режиме Alpha без защищенного контроллера",
+      "kind": "PROCEDURAL_ALPHA",
+      "trusted_receipt": null
+    },
     "scope": "Competitive and cross-sector research for route A",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
@@ -172,6 +176,10 @@
       }
     ],
     "deliverable": "One sourced comparison and recommendations for semantic architecture",
-    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED"
+    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+    "alpha_preflight": {
+      "input_texts_loaded": true,
+      "protected_dec_pre_exec": "NOT_CHECKED"
+    }
   }
 }
