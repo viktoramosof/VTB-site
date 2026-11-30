@@ -123,7 +123,7 @@
     "section_label": "Нашим гостям",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать “Нашим гостям” v0.1 в режиме Alpha без защищенного контроллера",
@@ -380,7 +380,14 @@
         "release_matrix_and_cms": "NOT_CHECKED",
         "revision_qa": "Rendered desktop/mobile and Chrome checks at 360/390/768/1440 px for disclosure, set context x3, form states, existing calendar, unavailable image and horizontal layout."
       },
-      "author_review": null,
+      "author_review": {
+        "stage": "guest_menu_section",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.2",
+        "scope": "P04 «Нашим гостям» card design and set enquiry flow. Example catering content remains provisional.",
+        "operator_wording": "Принимаю “Нашим гостям” v0.2",
+        "trusted_receipt": null
+      },
       "revision_scope": "P04 card design refinement. Original photos, ingredients, set links and neighbor sections retained. Featured fish set in dark navy center; compact layered paper panels on either side; horizontal tablet and stacked mobile presentation."
     },
     "previous_results": [
