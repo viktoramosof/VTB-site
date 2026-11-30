@@ -16,6 +16,17 @@
       "operator_wording": "Мы стараемся на этапе референсов найти страницу, полностью подходящую по структуре (это главный критерий)",
       "priority": "PRIMARY",
       "verification": "Compare whole pages with the agreed structure, including section coverage, hierarchy, and the main user path. Record matches and gaps. Use section-level references to supplement the closest full-page candidate if no full match is found."
+    },
+    {
+      "id": "HYP-01",
+      "status": "OPERATOR_SELECTED",
+      "source": "Operator clarification after procedural Bootstrap review v0.2",
+      "applies_to": [
+        "discovery",
+        "hypothesis_validation"
+      ],
+      "operator_wording": "От клиента не будет подтверждений гипотез. Все гипотезы мы будем тестировать на боевом домене. Технические подписи под гипотезами не нужны.",
+      "verification": "For each hypothesis define a production-domain test, what to measure, and what counts as supporting, disconfirming, or insufficient evidence. Track as a hypothesis until test results are available. No client confirmation or per-hypothesis signatures. This decision records a validation method."
     }
   ],
   "approved_input_decisions": [],
@@ -43,16 +54,30 @@
   "native_tool_enforcement": "NOT_ENFORCED",
   "next_stage_candidate": {
     "stage": "discovery",
-    "packet_version": "0.3",
-    "prior_packet_version": "0.2",
+    "packet_version": "0.4",
+    "prior_packet_version": "0.3",
     "status": "PROPOSED",
     "inherited_decisions": [
-      "REF-01"
+      "REF-01",
+      "HYP-01"
     ],
     "protected_preflight": {
       "trusted_approval": "TRUSTED_APPROVAL_NOT_CONNECTED",
       "source_binary_sha256": "NOT_CHECKED",
       "dec_pre_exec": "NOT_CHECKED"
+    },
+    "criteria_amendment": {
+      "id": "D4",
+      "validation_environment": "production_domain",
+      "client_confirmation_required": false,
+      "hypothesis_signatures_required": false,
+      "required_fields": [
+        "test",
+        "measurement",
+        "supporting_outcome",
+        "disconfirming_outcome",
+        "insufficient_evidence_outcome"
+      ]
     }
   },
   "procedural_review": {
