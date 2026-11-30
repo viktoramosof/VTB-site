@@ -123,7 +123,7 @@
     "section_label": "HERO",
     "packet_version": "0.4",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
+    "status": "PROCEDURAL_REVIEW_ACCEPTED",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать HERO v0.4 в режиме Alpha без защищенного контроллера",
@@ -411,7 +411,15 @@
         "production_validation": "NOT_STARTED",
         "release_and_CMS": "NOT_CHECKED"
       },
-      "author_review": null,
+      "author_review": {
+        "stage": "hero_visual_refinement",
+        "status": "PROCEDURAL_REVIEW_ACCEPTED",
+        "result_version": "0.6",
+        "artifact_sha256": "ed4b297724420854af2ff46c0e123d5f2aeaf894a64d858d7c71262db2730ee8",
+        "scope": "P02 HERO panorama, plaque, desktop object-linked actions, equal mobile actions and revised menu book.",
+        "operator_wording": "Принимаю HERO v0.6",
+        "trusted_receipt": null
+      },
       "revision_scope": "Desktop-only cover alignment, typography, and menu callout endpoint. Mobile retained pixel-identically at 360px."
     },
     "result_history": [
