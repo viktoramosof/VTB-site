@@ -121,8 +121,12 @@
     "stage": "hero_visual_concept",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "AWAITING_EXPLICIT_START_AUTHORIZATION",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать HERO v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "First visual composition of the HERO section (P02; HCA/FA-01 section assembly) of the full VIP portal under route A. P01 header and transition to P03 are context only. Excludes visual assembly of subsequent sections, full-page FA-02, production integration and publication.",
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
