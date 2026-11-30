@@ -237,9 +237,9 @@
       "protected_dec_pre_exec": "NOT_CHECKED"
     },
     "result": {
-      "version": "0.1",
+      "version": "0.2",
       "format": "standalone_html_specimen",
-      "sha256": "24d865562e43dc22b336d6b2ed72d7edae2a06efaadcdfbb87227df59193db8d",
+      "sha256": "04cbcd68eccd1f38de7290b532cdcad80a489ffca4994f597b65b9435b5d2849",
       "criteria": {
         "UI1": "PASS_INTERNAL_REVIEW",
         "UI2": "PASS_INTERNAL_REVIEW",
@@ -265,12 +265,52 @@
           "two entry points and restored game focus and scroll"
         ],
         "production_and_native_devices": "NOT_CHECKED",
-        "brand_font_palette_and_media_rights": "PENDING_SOURCE_VERIFICATION"
+        "brand_font_palette_and_media_rights": "PENDING_SOURCE_VERIFICATION",
+        "visual_review": "Reviewed event date, compact set details, navigation tiles, game banner and form in rendered specimens. Responsive and interactive regression tests passed."
       },
       "protected_dec_pre_exec": "NOT_CHECKED",
       "production_validation": "NOT_STARTED",
-      "author_review": null
-    }
+      "author_review": null,
+      "revision_note": "Richer event, set, service, navigation, form and game components within selected Art Direction."
+    },
+    "previous_results": [
+      {
+        "version": "0.1",
+        "format": "standalone_html_specimen",
+        "sha256": "24d865562e43dc22b336d6b2ed72d7edae2a06efaadcdfbb87227df59193db8d",
+        "criteria": {
+          "UI1": "PASS_INTERNAL_REVIEW",
+          "UI2": "PASS_INTERNAL_REVIEW",
+          "UI3": "PASS_INTERNAL_REVIEW",
+          "UI4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports_px": [
+            360,
+            768,
+            1440
+          ],
+          "component_examples": 12,
+          "color_roles": 15,
+          "text_contrast_min_sample": 6.99,
+          "control_target_min_sample_px": 44,
+          "coverage": [
+            "Cyrillic roles, responsive grid and wrap",
+            "focus and reduced motion",
+            "menu disclosure and topic handoff",
+            "form invalid, loading, error and success",
+            "two entry points and restored game focus and scroll"
+          ],
+          "production_and_native_devices": "NOT_CHECKED",
+          "brand_font_palette_and_media_rights": "PENDING_SOURCE_VERIFICATION"
+        },
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "production_validation": "NOT_STARTED",
+        "author_review": null,
+        "review_state": "SUPERSEDED"
+      }
+    ]
   },
   "alpha_stage_history": [
     {
