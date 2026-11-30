@@ -1,0 +1,29 @@
+{
+  "schema": "DIS-PROJECT-STATE/v2",
+  "project_repo": "viktoramosof/VTB-site",
+  "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
+  "active_stage": "bootstrap",
+  "stage_version": "0.1",
+  "stage_status": "IN_PROGRESS",
+  "route": null,
+  "history": [],
+  "decisions": [],
+  "approved_input_decisions": [],
+  "approved_start_sources": [],
+  "acceptance_criteria": [
+    {
+      "id": "B1",
+      "class": "REQUIRED",
+      "criterion": "Review repository preflight and initial configuration with the operator.",
+      "status": "NOT_CHECKED"
+    }
+  ],
+  "configuration_candidate": {
+    "version": "0.1",
+    "status": "PROPOSED",
+    "operator_selection": null
+  },
+  "next_stage_start_authorization": null,
+  "trusted_author_issuer": "TRUSTED_APPROVAL_NOT_CONNECTED",
+  "native_tool_enforcement": "NOT_ENFORCED"
+}
