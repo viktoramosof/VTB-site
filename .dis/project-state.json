@@ -118,23 +118,15 @@
     }
   },
   "alpha_next_stage_candidate": {
-    "stage": "prototype",
+    "stage": "reference_intelligence",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "READY_FOR_AUTHOR_REVIEW",
-    "start_authorization": {
-      "kind": "PROCEDURAL_ALPHA",
-      "operator_wording": "Выбираю HTML и разрешаю начать прототип v0.1 в режиме Alpha без защищенного контроллера",
-      "trusted_receipt": null
-    },
-    "scope": "Interactive low-fidelity prototype of the complete VIP portal for route A",
-    "format_selection": {
-      "status": "OPERATOR_SELECTED",
-      "recommended": "clickable_html",
-      "alternatives": [
-        "clickable_figma"
-      ],
-      "selection": "clickable_html"
+    "status": "PROPOSED",
+    "start_authorization": null,
+    "scope": "Find structurally comparable whole pages and transferable visual and interaction mechanisms for the accepted VIP portal",
+    "sourcing": {
+      "proposed": "External search, including cross-sector analogues; incorporate operator references if supplied.",
+      "primary_selection_rule": "REF-01: best whole-page structural match before supplemental section-level references."
     },
     "inputs": {
       "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
@@ -162,12 +154,22 @@
         "P06",
         "P07",
         "P08"
-      ]
+      ],
+      "prototype_result_version": "0.1",
+      "prototype_result_sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c"
     },
     "prompt_sources": [
       {
-        "path": "prompts/pcs-prototype-v1.1.md",
-        "sha256": "74678e8f9c344f44451bfd7dc8d536484e394ef8ce09ab3f5faf37be02ad6322"
+        "path": "prompts/pcs-reference-intelligence-v1.1.md",
+        "sha256": "8a61816e6186267a2cf6413731918651bd6b31ed4d309afd61f0721af12687cf"
+      },
+      {
+        "path": ".agents/skills/dis-reference-intelligence/SKILL.md",
+        "sha256": "41e96586fbea6eb066b5701258a1dbc6fb281500da03c824ad4e5b1f51cfba4c"
+      },
+      {
+        "path": "methodology/reference-evidence-calibration.md",
+        "sha256": "8e63b470b7d3d979ccdbdb253da516b5fa1a677263cbc4b293e7b7e7f07a8a3a"
       },
       {
         "path": "prompts/pcs-stage-start-v1.1.md",
@@ -180,68 +182,28 @@
     ],
     "acceptance_criteria": [
       {
-        "id": "PT1",
+        "id": "RI1",
         "class": "REQUIRED",
-        "criterion": "All nine sections are represented in the accepted order. The visible game entry is sixth, after services and before useful information. The floating game entry is available from the first screen."
+        "criterion": "Compare actual whole pages against all nine sections, their hierarchy and primary guest journeys in the accepted prototype. Prioritize a single full match; if unavailable show the closest inspected page, exact gaps and supplemental mechanisms."
       },
       {
-        "id": "PT2",
+        "id": "RI2",
         "class": "REQUIRED",
-        "criterion": "Demonstrate navigation to menu and manager, set details, opening the form with a prefilled topic, external information links, and demo form validation, success and error states. Verify action destinations and return."
+        "criterion": "For shortlisted URLs record date, visible evidence, desktop and mobile view where available, tested interactions or access limits."
       },
       {
-        "id": "PT3",
+        "id": "RI3",
         "class": "REQUIRED",
-        "criterion": "Verify both game entries lead to one dialog and closing restores focus and scroll. Check mobile from 360 px and desktop, including no obstruction of the manager form."
+        "criterion": "Explain transferable composition, hierarchy, visual rhythm and interaction patterns with transformation and evidence; keep official brand baseline and identify rejected alternatives."
       },
       {
-        "id": "PT4",
+        "id": "RI4",
         "class": "REQUIRED",
-        "criterion": "Identify demo data, simulated states and production dependencies. Maintain HYP-01 and provide a whole-page baseline for the next Reference Intelligence stage under REF-01."
+        "criterion": "Deliver a sourced comparison, a recommended whole-page reference or transparent best available match, and implications for Art Direction. Keep untested hypotheses open under HYP-01."
       }
     ],
-    "deliverable": "One inspectable, complete low-fidelity clickable prototype and short scenario verification record",
-    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
-    "alpha_preflight": {
-      "input_texts_loaded": true,
-      "protected_dec_pre_exec": "NOT_CHECKED"
-    },
-    "result": {
-      "version": "0.1",
-      "format": "clickable_html",
-      "sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c",
-      "criteria": {
-        "PT1": "PASS_INTERNAL_REVIEW",
-        "PT2": "PASS_INTERNAL_REVIEW",
-        "PT3": "PASS_INTERNAL_REVIEW",
-        "PT4": "PASS_INTERNAL_REVIEW"
-      },
-      "checks": {
-        "browser": "Chrome on Windows (Playwright)",
-        "viewports_px": [
-          "360x780",
-          "768x1024",
-          "1440x960"
-        ],
-        "covered": [
-          "ordered sections",
-          "internal navigation",
-          "menu disclosure",
-          "prefilled contact topic",
-          "demo validation, error and success",
-          "two game triggers, focus trap and restoration",
-          "form obstruction and horizontal overflow",
-          "external navigation and simulated destination return"
-        ],
-        "visual_review": "mobile and desktop screenshots reviewed, desktop-only menu duplication corrected and regression tested",
-        "native_device_and_full_browser_matrix": "NOT_CHECKED",
-        "production_services": "DEMO_ONLY"
-      },
-      "source_docx_binary_sha256": "NOT_CHECKED",
-      "protected_dec_pre_exec": "NOT_CHECKED",
-      "production_validation": "NOT_STARTED",
-      "author_review": null
-    }
+    "deliverable": "One Reference Intelligence dossier and whole-page structure comparison with source evidence",
+    "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED"
   },
   "alpha_stage_history": [
     {
@@ -455,6 +417,139 @@
           "review_state": "SUPERSEDED"
         }
       ]
+    },
+    {
+      "stage": "prototype",
+      "packet_version": "0.1",
+      "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
+      "status": "PROCEDURAL_REVIEW_ACCEPTED",
+      "start_authorization": {
+        "kind": "PROCEDURAL_ALPHA",
+        "operator_wording": "Выбираю HTML и разрешаю начать прототип v0.1 в режиме Alpha без защищенного контроллера",
+        "trusted_receipt": null
+      },
+      "scope": "Interactive low-fidelity prototype of the complete VIP portal for route A",
+      "format_selection": {
+        "status": "OPERATOR_SELECTED",
+        "recommended": "clickable_html",
+        "alternatives": [
+          "clickable_figma"
+        ],
+        "selection": "clickable_html"
+      },
+      "inputs": {
+        "methodology_revision": "d0d35f57547522dc73dade9e7f8f2a1a6ec93da5",
+        "discovery_result_version": "0.1",
+        "discovery_result_sha256": "6a76ae311b778fa41fe9142318a7509e4c76a9209afb0239d945f2f0fc563c6a",
+        "brief_version": "0",
+        "brief_binary_sha256": "NOT_CHECKED",
+        "inherited_decisions": [
+          "REF-01",
+          "HYP-01"
+        ],
+        "competitive_result_version": "0.1",
+        "competitive_result_sha256": "6b27c334709a330d24fc24b827b3fada9a0b2df01ff37116ada68a231f76e6fd",
+        "all_discovery_hypotheses": "OPEN_PENDING_PRODUCTION_TESTS",
+        "ui_kit": "NOT_YET_CREATED",
+        "semantic_result_version": "0.3",
+        "semantic_result_sha256": "3e2a1ca7b9fb4699aa2246475c06e017488f6ccc68dbd2fcb89bd4fff56246dd",
+        "section_order": [
+          "P01",
+          "P02",
+          "P03",
+          "P04",
+          "P05",
+          "P09",
+          "P06",
+          "P07",
+          "P08"
+        ]
+      },
+      "prompt_sources": [
+        {
+          "path": "prompts/pcs-prototype-v1.1.md",
+          "sha256": "74678e8f9c344f44451bfd7dc8d536484e394ef8ce09ab3f5faf37be02ad6322"
+        },
+        {
+          "path": "prompts/pcs-stage-start-v1.1.md",
+          "sha256": "ee6f2199eebac377067023eb16540a610e6b61da67d9859cbe7a0b0c5a2468a3"
+        },
+        {
+          "path": "prompts/pcs-stage-result-v1.1.md",
+          "sha256": "aa816aed16468915e9f0fd940f75ab0e182385ee4d7f0c14aeb9e9bdc44c95cc"
+        }
+      ],
+      "acceptance_criteria": [
+        {
+          "id": "PT1",
+          "class": "REQUIRED",
+          "criterion": "All nine sections are represented in the accepted order. The visible game entry is sixth, after services and before useful information. The floating game entry is available from the first screen."
+        },
+        {
+          "id": "PT2",
+          "class": "REQUIRED",
+          "criterion": "Demonstrate navigation to menu and manager, set details, opening the form with a prefilled topic, external information links, and demo form validation, success and error states. Verify action destinations and return."
+        },
+        {
+          "id": "PT3",
+          "class": "REQUIRED",
+          "criterion": "Verify both game entries lead to one dialog and closing restores focus and scroll. Check mobile from 360 px and desktop, including no obstruction of the manager form."
+        },
+        {
+          "id": "PT4",
+          "class": "REQUIRED",
+          "criterion": "Identify demo data, simulated states and production dependencies. Maintain HYP-01 and provide a whole-page baseline for the next Reference Intelligence stage under REF-01."
+        }
+      ],
+      "deliverable": "One inspectable, complete low-fidelity clickable prototype and short scenario verification record",
+      "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
+      "alpha_preflight": {
+        "input_texts_loaded": true,
+        "protected_dec_pre_exec": "NOT_CHECKED"
+      },
+      "result": {
+        "version": "0.1",
+        "format": "clickable_html",
+        "sha256": "adf2049d02dae7e7379cd4052ef08e7bf3ff7302f6d7e16e783c5db21dc9050c",
+        "criteria": {
+          "PT1": "PASS_INTERNAL_REVIEW",
+          "PT2": "PASS_INTERNAL_REVIEW",
+          "PT3": "PASS_INTERNAL_REVIEW",
+          "PT4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows (Playwright)",
+          "viewports_px": [
+            "360x780",
+            "768x1024",
+            "1440x960"
+          ],
+          "covered": [
+            "ordered sections",
+            "internal navigation",
+            "menu disclosure",
+            "prefilled contact topic",
+            "demo validation, error and success",
+            "two game triggers, focus trap and restoration",
+            "form obstruction and horizontal overflow",
+            "external navigation and simulated destination return"
+          ],
+          "visual_review": "mobile and desktop screenshots reviewed, desktop-only menu duplication corrected and regression tested",
+          "native_device_and_full_browser_matrix": "NOT_CHECKED",
+          "production_services": "DEMO_ONLY"
+        },
+        "source_docx_binary_sha256": "NOT_CHECKED",
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "production_validation": "NOT_STARTED",
+        "author_review": {
+          "status": "PROCEDURAL_REVIEW_ACCEPTED",
+          "stage": "prototype",
+          "result_version": "0.1",
+          "scope": "Approved low-fidelity HTML prototype, section order and demonstrated guest journeys for route A",
+          "operator_wording": "согласовываем прототип",
+          "trusted_receipt": null
+        }
+      }
     }
   ]
 }
