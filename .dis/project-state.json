@@ -121,7 +121,7 @@
     "stage": "creative_synthesis",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "NEEDS_WORK",
+    "status": "READY_FOR_AUTHOR_REVIEW",
     "start_authorization": {
       "kind": "PROCEDURAL_ALPHA",
       "operator_wording": "Разрешаю начать Creative Synthesis v0.1 в режиме Alpha без защищенного контроллера",
@@ -252,16 +252,16 @@
     "protected_preflight": "TRUSTED_APPROVAL_NOT_CONNECTED",
     "native_tool_enforcement": "NOT_ENFORCED",
     "result": {
-      "version": "0.1",
+      "version": "0.2",
       "format": "markdown_creative_synthesis_packet",
-      "sha256": "c4cb59ef44747c7dbef2da44d8ffc0699d45efc2d2805ade1424d89a049f7dc4",
+      "sha256": "d75222e4a6e651eb4f1d8cd0692a1827cd69d860994dd5d3ed169ab3ba2fa7a4",
       "artifact": {
-        "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.1.md",
+        "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.2.md",
         "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
-        "library_version": 0
+        "library_version": 1
       },
       "criteria": {
-        "CS1": "PARTIAL_ORIGINAL_BRIEF_BINARY_NOT_VERIFIED",
+        "CS1": "PASS_INTERNAL_REVIEW",
         "CS2": "PASS_INTERNAL_REVIEW",
         "CS3": "PASS_INTERNAL_REVIEW",
         "CS4": "PASS_INTERNAL_REVIEW"
@@ -270,7 +270,7 @@
         "prior_stage_artifact_hashes_verified": 7,
         "brief_text_loaded": true,
         "brief_file_version": "0",
-        "brief_binary_sha256": "NOT_CHECKED",
+        "brief_binary_sha256": "773c23f3ff67276d894bf4e0a8541b6e1bf82a9ce13ab5bc8201c4347e734295",
         "section_order_verified_against_html": [
           "P01",
           "P02",
@@ -284,19 +284,67 @@
         ],
         "traceable_requirements": 13,
         "actual_hero": "NOT_STARTED",
-        "production_validation": "NOT_STARTED"
+        "production_validation": "NOT_STARTED",
+        "brief_verification": "Local DOCX binary hashed; text and byte length match both attached versions."
       },
       "proposed_production_route": {
         "primary": "R2_VISUAL_TO_CODE",
         "fallback": "R1_DIRECT_CODE"
       },
       "protected_dec_pre_exec": "NOT_CHECKED",
-      "procedural_dec_pre_exec": "STOP_DEC_001",
-      "blockers": [
-        "Original brief DOCX bytes could not be retrieved to calculate SHA-256; read complete extracted text and verified original file ID and version."
-      ],
+      "procedural_dec_pre_exec": "PENDING_FOR_HERO",
+      "blockers": [],
       "author_review": null
-    }
+    },
+    "previous_results": [
+      {
+        "version": "0.1",
+        "format": "markdown_creative_synthesis_packet",
+        "sha256": "c4cb59ef44747c7dbef2da44d8ffc0699d45efc2d2805ade1424d89a049f7dc4",
+        "artifact": {
+          "filename": "VTB-Arena-DIS-Creative-Synthesis-v0.1.md",
+          "library_file_id": "libfile_fde3_f-2f8e62a626cc8191b566f71c76f68451_7a21fd50f6dc8191aa3f6d708d6e2749",
+          "library_version": 0
+        },
+        "criteria": {
+          "CS1": "PARTIAL_ORIGINAL_BRIEF_BINARY_NOT_VERIFIED",
+          "CS2": "PASS_INTERNAL_REVIEW",
+          "CS3": "PASS_INTERNAL_REVIEW",
+          "CS4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "prior_stage_artifact_hashes_verified": 7,
+          "brief_text_loaded": true,
+          "brief_file_version": "0",
+          "brief_binary_sha256": "NOT_CHECKED",
+          "section_order_verified_against_html": [
+            "P01",
+            "P02",
+            "P03",
+            "P04",
+            "P05",
+            "P09",
+            "P06",
+            "P07",
+            "P08"
+          ],
+          "traceable_requirements": 13,
+          "actual_hero": "NOT_STARTED",
+          "production_validation": "NOT_STARTED"
+        },
+        "proposed_production_route": {
+          "primary": "R2_VISUAL_TO_CODE",
+          "fallback": "R1_DIRECT_CODE"
+        },
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "procedural_dec_pre_exec": "STOP_DEC_001",
+        "blockers": [
+          "Original brief DOCX bytes could not be retrieved to calculate SHA-256; read complete extracted text and verified original file ID and version."
+        ],
+        "author_review": null,
+        "review_state": "SUPERSEDED"
+      }
+    ]
   },
   "alpha_stage_history": [
     {
