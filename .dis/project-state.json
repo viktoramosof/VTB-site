@@ -237,9 +237,9 @@
       "protected_dec_pre_exec": "NOT_CHECKED"
     },
     "result": {
-      "version": "0.2",
+      "version": "0.3",
       "format": "standalone_html_specimen",
-      "sha256": "04cbcd68eccd1f38de7290b532cdcad80a489ffca4994f597b65b9435b5d2849",
+      "sha256": "e9c86bee6b29c5325aa9557ba55b0bd4ce440108a1c362f89b66e69bea52528d",
       "criteria": {
         "UI1": "PASS_INTERNAL_REVIEW",
         "UI2": "PASS_INTERNAL_REVIEW",
@@ -255,7 +255,7 @@
         ],
         "component_examples": 12,
         "color_roles": 15,
-        "text_contrast_min_sample": 6.99,
+        "text_contrast_min_sample": 6.4,
         "control_target_min_sample_px": 44,
         "coverage": [
           "Cyrillic roles, responsive grid and wrap",
@@ -266,12 +266,12 @@
         ],
         "production_and_native_devices": "NOT_CHECKED",
         "brand_font_palette_and_media_rights": "PENDING_SOURCE_VERIFICATION",
-        "visual_review": "Reviewed event date, compact set details, navigation tiles, game banner and form in rendered specimens. Responsive and interactive regression tests passed."
+        "visual_review": "Illustrative imagery and desktop and mobile display reviewed. Interactive checks passed at 360, 768 and 1440 px."
       },
       "protected_dec_pre_exec": "NOT_CHECKED",
       "production_validation": "NOT_STARTED",
       "author_review": null,
-      "revision_note": "Richer event, set, service, navigation, form and game components within selected Art Direction."
+      "revision_note": "Add illustrative generated photography and refine the hierarchy of events, sets, navigation, form and game components."
     },
     "previous_results": [
       {
@@ -308,6 +308,44 @@
         "protected_dec_pre_exec": "NOT_CHECKED",
         "production_validation": "NOT_STARTED",
         "author_review": null,
+        "review_state": "SUPERSEDED"
+      },
+      {
+        "version": "0.2",
+        "format": "standalone_html_specimen",
+        "sha256": "04cbcd68eccd1f38de7290b532cdcad80a489ffca4994f597b65b9435b5d2849",
+        "criteria": {
+          "UI1": "PASS_INTERNAL_REVIEW",
+          "UI2": "PASS_INTERNAL_REVIEW",
+          "UI3": "PASS_INTERNAL_REVIEW",
+          "UI4": "PASS_INTERNAL_REVIEW"
+        },
+        "checks": {
+          "browser": "Chrome on Windows",
+          "viewports_px": [
+            360,
+            768,
+            1440
+          ],
+          "component_examples": 12,
+          "color_roles": 15,
+          "text_contrast_min_sample": 6.99,
+          "control_target_min_sample_px": 44,
+          "coverage": [
+            "Cyrillic roles, responsive grid and wrap",
+            "focus and reduced motion",
+            "menu disclosure and topic handoff",
+            "form invalid, loading, error and success",
+            "two entry points and restored game focus and scroll"
+          ],
+          "production_and_native_devices": "NOT_CHECKED",
+          "brand_font_palette_and_media_rights": "PENDING_SOURCE_VERIFICATION",
+          "visual_review": "Reviewed event date, compact set details, navigation tiles, game banner and form in rendered specimens. Responsive and interactive regression tests passed."
+        },
+        "protected_dec_pre_exec": "NOT_CHECKED",
+        "production_validation": "NOT_STARTED",
+        "author_review": null,
+        "revision_note": "Richer event, set, service, navigation, form and game components within selected Art Direction.",
         "review_state": "SUPERSEDED"
       }
     ]
