@@ -123,8 +123,12 @@
     "section_label": "Для юных гостей",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать “Для юных гостей” v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "HCA/FA-01 design of section P09 and an original, short, playable arena-themed mini-game in the existing overlay. Amend the existing floating entry only as required for interaction and layout. Use a choice of matching pairs as the proposed game mechanic. Preserve the accepted page structure and adjacent sections.",
     "inputs": {
       "route": "A",
