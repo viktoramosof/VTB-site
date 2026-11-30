@@ -123,8 +123,12 @@
     "section_label": "Связь с менеджером",
     "packet_version": "0.1",
     "mode": "UNCONTROLLED_ALPHA_EXPLORATION",
-    "status": "PROPOSED",
-    "start_authorization": null,
+    "status": "IN_PROGRESS",
+    "start_authorization": {
+      "kind": "PROCEDURAL_ALPHA",
+      "operator_wording": "Разрешаю начать “Связь с менеджером” v0.1 в режиме Alpha без защищенного контроллера",
+      "trusted_receipt": null
+    },
     "scope": "HCA/FA-01 design and browser prototype for P07, eighth after P06 and before P08. Preserve general and contextual contact entry points. Prototype sending without live transmission or storage of submitted data.",
     "inputs": {
       "route": "A",
