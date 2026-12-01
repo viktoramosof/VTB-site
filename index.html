@@ -1369,7 +1369,6 @@ footer{background:var(--surface);padding-block:24px 88px}.foot-inner{display:fle
 
 
 .hero.hero-v04 {
-  --prior-plaque-scene:url("assets/image-07.webp");
   container-type:inline-size;
   aspect-ratio:2/1;
   min-height:0;
@@ -1377,18 +1376,25 @@ footer{background:var(--surface);padding-block:24px 88px}.foot-inner{display:fle
 .hero.hero-v04 .scene-picture img { object-fit:fill; }
 .hero.hero-v04:not(.scene-no-image)::after { background:linear-gradient(0deg,#05112278,transparent 21%); }
 .hero-v04-plaque {
+  left:6.36%;
+  top:23.86%;
+  width:13.69%;
+  height:14.84%;
+  background:
+    radial-gradient(ellipse at 42% 12%,#f0d8b5b8,transparent 68%),
+    linear-gradient(110deg,#ddbd93,#e8cfaa 45%,#c7ae8f);
   position:absolute;
-  left:4.2%;
-  top:21.4%;
-  width:18.2%;
-  height:25.2%;
-  background-image:var(--prior-plaque-scene);
-  background-size:357.143% 362.319%;
-  background-position:6.25% 17.956%;
-  mask-image:linear-gradient(90deg,transparent,#000 10%,#000 91%,transparent),
-    linear-gradient(0deg,transparent,#000 5%,#000 93%,transparent);
-  mask-composite:intersect;
   pointer-events:none;
+  clip-path:polygon(0 0,100% 30.46%,100% 100%,0 89.22%);
+}
+.hero-v04-plaque img {
+  display:block;
+  position:absolute;
+  left:50%;
+  top:55%;
+  width:89%;
+  height:auto;
+  transform:translate(-50%,-50%) rotate(5.7deg);
 }
 .hero.hero-v04.scene-no-image { min-height:340px; }
 .hero.hero-v04.scene-no-image .hero-v04-plaque { display:none; }
@@ -1699,7 +1705,7 @@ body {
       <source media="(max-width:720px)" srcset="assets/image-08.webp">
       <img alt="" fetchpriority="high" src="assets/image-09.webp" onerror="this.closest('.hero-scene').classList.add('scene-no-image')">
     </picture>
-    <div class="hero-v04-plaque" aria-hidden="true"></div>
+    <div class="hero-v04-plaque" aria-hidden="true"><img alt="" src="assets/hero-plaque-logo.png" width="1280" height="672"></div>
     <picture><source media="(min-width:721px)" srcset="assets/image-10.webp"><img class="hero-menu-cover" alt="" aria-hidden="true" src="assets/image-11.webp"></picture>
     <div class="actions scene-actions">
       <a class="button hero-primary" href="#menu"><svg class="action-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h14"/></svg><span>Посмотреть меню</span></a>
