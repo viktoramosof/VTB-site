@@ -1465,7 +1465,21 @@ footer{background:var(--surface);padding-block:24px 88px}.foot-inner{display:fle
 }
 @media(max-width:720px){
   .hero.hero-v04 { aspect-ratio:9/16; }
-  .hero-v04-plaque { display:none; }
+  .hero-v04-plaque {
+    left:5.63%;
+    top:16.83%;
+    width:41.72%;
+    height:8.44%;
+    background:
+      radial-gradient(ellipse at 24% 11%,#fff0d9b8,transparent 70%),
+      linear-gradient(110deg,#ddc6ae,#eddbca 52%,#c9bbae);
+    clip-path:polygon(0 0,100% 24%,100% 100%,0 89%);
+  }
+  .hero-v04-plaque img {
+    width:86%;
+    top:52%;
+    transform:translate(-50%,-50%) rotate(4.7deg);
+  }
   .hero.hero-v04:not(.scene-no-image) .scene-actions .button {
     font-size:clamp(.73rem,3.5vw,1rem);
     max-width:46%;
